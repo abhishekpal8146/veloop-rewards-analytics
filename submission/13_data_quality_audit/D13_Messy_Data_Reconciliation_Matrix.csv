@@ -1,0 +1,21 @@
+Audit_Row_Index,User_ID,Defect_Category,Affected_Column,Clean_Value,Messy_Value,Audit_Classification,Recommended_ETL_Handling
+Row 1001,VLUSR000779,Exact Row Duplicate,Full Row (All Columns),Original at Row 779,Identical duplicate record,Injected Synthetic Defect,Deduplicate on user_id; preserve first occurrence; log duplicate to D13 audit table.
+Row 1002,VLUSR000335,Exact Row Duplicate,Full Row (All Columns),Original at Row 335,Identical duplicate record,Injected Synthetic Defect,Deduplicate on user_id; preserve first occurrence; log duplicate to D13 audit table.
+Row 1003,VLUSR000272,Exact Row Duplicate,Full Row (All Columns),Original at Row 272,Identical duplicate record,Injected Synthetic Defect,Deduplicate on user_id; preserve first occurrence; log duplicate to D13 audit table.
+Row 1004,VLUSR000803,Exact Row Duplicate,Full Row (All Columns),Original at Row 803,Identical duplicate record,Injected Synthetic Defect,Deduplicate on user_id; preserve first occurrence; log duplicate to D13 audit table.
+Row 1005,VLUSR000217,Exact Row Duplicate,Full Row (All Columns),Original at Row 217,Identical duplicate record,Injected Synthetic Defect,Deduplicate on user_id; preserve first occurrence; log duplicate to D13 audit table.
+Row 1006,VLUSR000409,Exact Row Duplicate,Full Row (All Columns),Original at Row 409,Identical duplicate record,Injected Synthetic Defect,Deduplicate on user_id; preserve first occurrence; log duplicate to D13 audit table.
+Row 1007,VLUSR000813,Exact Row Duplicate,Full Row (All Columns),Original at Row 813,Identical duplicate record,Injected Synthetic Defect,Deduplicate on user_id; preserve first occurrence; log duplicate to D13 audit table.
+Row 1008,VLUSR000095,Exact Row Duplicate,Full Row (All Columns),Original at Row 95,Identical duplicate record,Injected Synthetic Defect,Deduplicate on user_id; preserve first occurrence; log duplicate to D13 audit table.
+Row 2,VLUSR000001,Injected Missing Profile Value,city,Bhubaneswar,NULL (Missing),Injected Synthetic Defect,Impute from clean dimension during staging or populate with 'Unknown/Pending'.
+Row 3,VLUSR000002,Injected Missing Profile Value,acquisition_source,Direct,NULL (Missing),Injected Synthetic Defect,Impute from clean dimension or default to 'Unassigned'.
+Row 4,VLUSR000003,Injected Missing Profile Value,primary_device,Android,NULL (Missing),Injected Synthetic Defect,Impute from session telemetry user-agent header.
+Row 5,VLUSR000004,Injected Missing Profile Value,onboarding_status,Completed,NULL (Missing),Injected Synthetic Defect,Derive state conditionally from milestone achievement history.
+Row 6,VLUSR000005,Injected Missing Profile Value,last_login_datetime,2026-09-17 14:00:00 (46271.58),NULL (Missing),Injected Synthetic Defect,Derive from latest valid session_start timestamp in 02_Sessions.
+Row 7,VLUSR000006,Injected Missing Profile Value,email_verification_status,Pending,NULL (Missing),Injected Synthetic Defect,Flag account as 'Unverified' pending auth token handshake.
+Row 8,VLUSR000007,Injected Missing Profile Value,age,38,NULL (Missing),Injected Synthetic Defect,Impute with cohort median age (34) or retain as NULL for voluntary profile fields.
+Row 9,VLUSR000008,Injected Missing Profile Value,gender,Female,NULL (Missing),Injected Synthetic Defect,Retain as 'Not Disclosed' in compliance with privacy guidelines.
+Row 22,VLUSR000021,Synthetic Timestamp Drift,registration_datetime,2026-08-28 01:53:00 (46252.08),2026-05-28 10:35:00 (46160.44),Injected Synthetic Defect,Audit drift against earliest session/event timestamp; flag as anomalous history drift.
+Row 23,VLUSR000022,Synthetic Timestamp Drift,registration_datetime,2026-06-10 05:51:00 (46173.24),2026-06-28 09:20:00 (46191.39),Injected Synthetic Defect,Audit drift against milestone registration event; synchronize to authoritative auth log.
+Row 24,VLUSR000023,Invalid Data Type / String Literal,registration_datetime,2026-07-09 09:52:00 (46202.41),N/A (String Literal),Injected Synthetic Defect,Reject at ingestion schema validation; coerce string to NULL; quarantine for auth review.
+Row 25,VLUSR000024,Impossible Date / Semantic Error,registration_datetime,2026-05-26 18:16:00 (46158.76),2026-14-02 12:00 (Month 14),Injected Synthetic Defect,Enforce ISO-8601 YYYY-MM-DD regex validation at API gateway; reject impossible calendar values (MM > 12).

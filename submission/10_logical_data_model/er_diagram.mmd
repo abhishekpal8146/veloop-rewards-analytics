@@ -1,0 +1,167 @@
+erDiagram
+    %% ============================================================
+    %% D10 Logical Data Model - Work Package H (H4) - MAIN ER DIAGRAM
+    %% Legend:
+    %%   PK = primary key, FK = foreign key, UK = unique key,
+    %%   UK used with CANDIDATE comment = candidate key (unresolved)
+    %%   Status suffixes: _Cs = Confirmed (simulated data only)
+    %%                    _P  = Proposed, _TBV = To Be Verified
+    %%   ||--o{  one to zero-or-many      ||--|{  one to one-or-many
+    %%   |o--o{  zero-or-one (nullable child field) to zero-or-many
+    %%   Key rules: users.user_id, sessions.session_id, events.event_id,
+    %%   task_activity.activity_id are Confirmed ONLY in the simulated
+    %%   workbooks (fictional). transaction_id, withdrawal_id, referral_id,
+    %%   exchange_id are Proposed/unverified (GAP-003, OQ-SG1-1, SF1, D06 s5).
+    %%   transaction_id is drawn WITHOUT a PK marker: candidate key (TBV).
+    %%   daily_activity is a derived aggregate (R19) - intentionally excluded.
+    %%   Rewards<->Wallet detail: see er_diagram_transactions.mmd (R7-R9, R18).
+    %% ============================================================
+
+    USERS {
+        string user_id PK "(C-sim) VLUSR000001"
+        string registration_datetime ""
+        string acquisition_source ""
+        string referral_code ""
+        string account_status ""
+        string consent_status "Restricted PII"
+    }
+
+    SESSIONS {
+        string session_id PK "(C-sim) SESS0000001"
+        string user_id FK "(C-sim)"
+        datetime session_start ""
+        datetime session_end ""
+        int session_duration_seconds ""
+        string entry_point ""
+        string exit_feature ""
+    }
+
+    FEATURE_EVENTS {
+        string event_id PK "(C-sim) EVT00000001"
+        string user_id FK "(C-sim)"
+        string session_id FK "(C-sim)"
+        datetime event_datetime ""
+        string feature_name "casing conflict D04s6-3"
+        string event_name ""
+        string event_status ""
+        int sequence_number ""
+    }
+
+    TASKS {
+        string task_id UK "(TBV) candidate key - TASK0071 dict absent"
+        string task_type "P (D05 C1)"
+        string feature "P - absent in data"
+    }
+
+    TASK_ACTIVITY {
+        string activity_id PK "(C-sim) ACT0000001 - not a transaction"
+        string user_id FK "(C-sim)"
+        string session_id FK "(C-sim)"
+        string task_id FK "(TBV)"
+        string task_category ""
+        datetime task_started_at ""
+        datetime task_completed_at "nullable"
+        string task_status ""
+        string failure_reason ""
+        string reward_status "proxy only"
+    }
+
+    REWARDS {
+        string activity_id FK "(C-sim) part of candidate CK"
+        string reward_event_type "part of candidate key - 4 enum P"
+        string ledger_transaction_id FK "to credit row only - R8a (P)"
+        string original_event_id "SOFT REF (P) to originating reward event envelope event_id - NOT an enforceable self-FK: rewards has no confirmed PK (SE2 s3.3)"
+        decimal reward_amount "P - absent in data"
+        string reward_unit "P"
+        string idempotency_key "P - SE2 s5.1 SHA256 4-part"
+    }
+
+%%   WALLET_TRANSACTIONS field provenance: D09 wallet_ledger has exactly 9 canonical
+%%   dictionary fields (transaction_id, timestamp, transaction_type, amount, unit, status,
+%%   source, reference_id, reversal_ref_id). user_id is D06 s4.4 logical-model field 2,
+%%   drawn here as a proposed FK extension to USERS - it is NOT one of the 9 D09 fields.
+    WALLET_TRANSACTIONS {
+        string transaction_id UK "CANDIDATE key only - TBV absent GAP-003"
+        string user_id FK "(P) D06 s4.4 logical-model field 2 - proposed FK extension; NOT one of the 9 D09 wallet_ledger dictionary fields"
+        datetime timestamp ""
+        string transaction_type "4 documented + 4 unsupported"
+        decimal amount "unsigned - direction via type"
+        string unit "roles Verified SRC-005"
+        string status "P 5-enum"
+        string source "P"
+        string reference_id "POLYMORPHIC - not a normal FK"
+        string reversal_ref_id FK "self - append-only GAP-004"
+    }
+
+    WITHDRAWALS {
+        string withdrawal_id PK "(P) no public id - DCM-021"
+        string user_id FK "(P) D06 s4.4 logical-model field 2 - proposed FK extension; NOT one of the 9 D09 wallet_ledger dictionary fields"
+        string payout_method "frozen TBV - ASM-003"
+        decimal requested_amount "10 INR min ASM-007"
+        string currency ""
+        datetime requested_timestamp ""
+        string eligibility_flags "SRC-004 categories"
+    }
+
+    WITHDRAWAL_TRANSITIONS {
+        string withdrawal_id FK "(P)"
+        string status_from "SF1 s2 states"
+        string status_to ""
+        datetime transition_timestamp ""
+        string reason_category "conditional - GAP-005"
+        string verifier_type "conditional"
+    }
+
+    REFERRALS {
+        string referral_id PK "(P) generation OQ-SG1-1"
+        string referring_user_id FK "(P)"
+        string referred_user_id FK "nullable before S2 - 0..1 per instance"
+        string referral_status "P 6-enum SG1 s5"
+        datetime referral_created_at ""
+        datetime registration_timestamp ""
+        datetime activation_timestamp "def OQ-R3"
+        string attribution_status "P - OQ-R2"
+        string conversion_action "placeholder OQ-R1"
+        string invalidity_reason_category "placeholder OQ-R4"
+    }
+
+    MILESTONES {
+        string user_id FK "(C-sim) join key - not in D09 4-field set"
+        string session_id FK "(C-sim) join key - not in D09 4-field set"
+        string milestone_type "D09 field 1 - value set unenumerated"
+        datetime milestone_datetime "D09 field 2"
+        int milestone_value "D09 field 3"
+        string source_event "D09 field 4 - soft ref not FK"
+    }
+
+    EXCHANGE_CONVERSIONS {
+        string exchange_id PK "(P) no public id"
+        string user_id FK "(P) D06 s4.4 logical-model field 2 - proposed FK extension; NOT one of the 9 D09 wallet_ledger dictionary fields"
+        string from_currency "roles Verified SRC-005"
+        string to_currency ""
+        string exchange_status "P"
+    }
+
+    %% ---- Confirmed (simulated) relationships ----
+    USERS ||--o{ SESSIONS : "R1 user_id (C-sim)"
+    SESSIONS ||--|{ FEATURE_EVENTS : "R2 session_id (C-sim)"
+    USERS ||--o{ FEATURE_EVENTS : "R3 user_id (C-sim)"
+    USERS ||--o{ TASK_ACTIVITY : "R4 user_id (C-sim)"
+    SESSIONS ||--o{ TASK_ACTIVITY : "R5 session_id (C-sim)"
+    USERS ||--o{ MILESTONES : "R15 user_id (C-sim)"
+    SESSIONS ||--o{ MILESTONES : "R16 session_id (C-sim)"
+
+    %% ---- To Be Verified ----
+    TASKS ||--o{ TASK_ACTIVITY : "R6 task_id (TBV - dict absent)"
+
+    %% ---- Proposed design relationships ----
+    REWARDS ||--|| WALLET_TRANSACTIONS : "R8a ledger_transaction_id to ORIGINAL credit row (P) reversals see detail diagram"
+    WALLET_TRANSACTIONS |o--o{ WALLET_TRANSACTIONS : "R9 reversal_ref_id self-join (P - GAP-003)"
+    USERS ||--o{ WALLET_TRANSACTIONS : "R10 user_id (P)"
+    USERS ||--o{ WITHDRAWALS : "R11 user_id (P)"
+    WITHDRAWALS ||--|{ WITHDRAWAL_TRANSITIONS : "R12 withdrawal_id (P) one record per status change SF1"
+    USERS ||--o{ REFERRALS : "R13 referring_user_id (P)"
+    %% R14: |o on USERS side = 0..1 referred user per referral (referred_user_id nullable before S2);
+    %% o{ on REFERRALS side = 0..N referral records per user. No self-referral guard G4.
+    USERS |o--o{ REFERRALS : "R14 referred_user_id 0..1 per referral - nullable before S2 (P) no self-referral G4"
+    USERS ||--o{ EXCHANGE_CONVERSIONS : "R17 user_id (P)"

@@ -1,0 +1,91 @@
+erDiagram
+    %% ============================================================
+    %% D10 Logical Data Model - Work Package H (H4)
+    %% DETAIL DIAGRAM: Rewards <-> Wallet Transactions and event linkage
+    %% (R7, R8a, R8b, R9, R18 + event envelope)
+    %% Legend:
+    %%   PK = primary key, FK = foreign key, UK = unique key; UK + CANDIDATE comment = candidate key (unresolved)
+    %%   (P) = Proposed, (C-sim) = Confirmed simulated only, TBV = To Be Verified
+    %%   R8a: reward -> ORIGINAL credit ledger row, 1..1 via
+    %%        rewards.ledger_transaction_id (Proposed, GAP-003 unverified)
+    %%   R8b: reward -> appended reversal/correction ledger rows, 1..0..N
+    %%        INDIRECT: rows reachable only via wallet_transactions.reversal_ref_id
+    %%        self-join chain. The rewards payload has NO field enumerating
+    %%        its reversal/correction rows - ledger-design linkage, not an
+    %%        enforceable rewards-side FK (D06 s4.4 field 10, GAP-004, SE2 s3.3).
+    %%   R9:  wallet_transactions self-join for reversals (Proposed).
+    %%   R18: polymorphic reference_id - cannot be a normal FK.
+    %%   Envelope: every event carries event_id/event_name/event_datetime/user_id
+    %%   (D08 Common Event Envelope sheet); session_id, transaction_id,
+    %%   referral_id, idempotency_key conditional per event family.
+    %% ============================================================
+
+    REWARDS {
+        string activity_id FK "(C-sim) part of candidate CK"
+        string reward_event_type "part of candidate key - 4 enum P"
+        string ledger_transaction_id FK "R8a - to credit row ONLY (P)"
+        string original_event_id "SOFT REF (P) to originating reward event envelope event_id - NOT an enforceable self-FK: rewards has no confirmed PK (SE2 s3.3)"
+        decimal reward_amount "P - absent in data"
+        string reward_unit "P"
+        string idempotency_key "P - SE2 s5.1 SHA256 4-part"
+    }
+
+%%   WALLET_TRANSACTIONS field provenance: D09 wallet_ledger has exactly 9 canonical
+%%   dictionary fields (transaction_id, timestamp, transaction_type, amount, unit, status,
+%%   source, reference_id, reversal_ref_id). user_id is D06 s4.4 logical-model field 2,
+%%   drawn here as a proposed FK extension to USERS - it is NOT one of the 9 D09 fields.
+    WALLET_TRANSACTIONS {
+        string transaction_id UK "CANDIDATE key only - TBV absent GAP-003"
+        string user_id FK "(P) D06 s4.4 logical-model field 2 - proposed FK extension; NOT one of the 9 D09 wallet_ledger dictionary fields"
+        string transaction_type "reward_credit / reversal / system_correction / exchange_conversion"
+        decimal amount "unsigned - direction via type"
+        string unit "roles Verified SRC-005"
+        string status "P 5-enum"
+        string reference_id "POLYMORPHIC - R18 - not a normal FK"
+        string reversal_ref_id FK "R9 - points to ORIGINAL transaction_id"
+    }
+
+    TASK_ACTIVITY {
+        string activity_id PK "(C-sim) ACT0000001"
+        string user_id FK "(C-sim)"
+        string task_id FK "(TBV)"
+        string task_status ""
+        string reward_status "proxy only - zero decoupling in sim"
+    }
+
+    WITHDRAWALS {
+        string withdrawal_id PK "(P) no public id - DCM-021"
+        string user_id FK "(P) D06 s4.4 logical-model field 2 - proposed FK extension; NOT one of the 9 D09 wallet_ledger dictionary fields"
+        string requested_amount ""
+    }
+
+    EXCHANGE_CONVERSIONS {
+        string exchange_id PK "(P) no public id"
+        string from_currency "roles Verified SRC-005"
+        string to_currency ""
+    }
+
+    TASK_EVENTS {
+        string event_id PK "(C-sim format)"
+        string failure_category "SE1 s5 - 5 enum P"
+        string failure_stage "SE1 s5 - 4 enum P"
+        string provider_id "P"
+    }
+
+    REFERRALS {
+        string referral_id PK "(P) generation OQ-SG1-1"
+        string referring_user_id FK "(P)"
+        string referred_user_id FK "nullable before S2"
+        string reward_linkage "P - JSON to SE2 event + ledger tx"
+    }
+
+    %% ---- Design flow: task activity to reward to ledger ----
+    TASK_ACTIVITY ||--o{ REWARDS : "R7 activity_id (P) decoupling design - sim shows 1:1 completed-credited"
+    REWARDS ||--|| WALLET_TRANSACTIONS : "R8a ledger_transaction_id ORIGINAL credit row 1..1 (P)"
+    REWARDS ||..o{ WALLET_TRANSACTIONS : "R8b reversal/correction rows 0..N INDIRECT via reversal_ref_id chain - no rewards-side FK (P)"
+    WALLET_TRANSACTIONS |o--o{ WALLET_TRANSACTIONS : "R9 reversal_ref_id self-join append-only (P - GAP-004)"
+    TASK_ACTIVITY |o..o{ WALLET_TRANSACTIONS : "R18 reference_id polymorphic activity_id (P)"
+    WITHDRAWALS |o..o{ WALLET_TRANSACTIONS : "R18 reference_id polymorphic withdrawal_id (P)"
+    EXCHANGE_CONVERSIONS |o..o{ WALLET_TRANSACTIONS : "R18 reference_id polymorphic exchange_id (P)"
+    REFERRALS |o..o{ WALLET_TRANSACTIONS : "R18 reference_id polymorphic ticket_reference (P)"
+    TASK_ACTIVITY ||--o{ TASK_EVENTS : "failure projection SE1 s5 - analytical slice not separate entity (D08-OQ-4)"

@@ -1,0 +1,97 @@
+================================================================================
+VELOOP REWARDS INTERNSHIP — DELIVERABLE 14 SOURCE INTEGRITY MANIFEST
+Generated Timestamp: 2026-11-30T15:46:46.391341
+Verification Type: Cryptographic SHA-256 Integrity Verification
+Deliverable Scope: D14 Dashboard Blueprint (Seven Dashboards SO1–SO7)
+Target Directory: submission\14_dashboard_blueprint\
+================================================================================
+
+--- 1. CREATED DELIVERABLE 14 (D14) OUTPUT ARTIFACTS ---
+Location: submission\14_dashboard_blueprint\
+
+Artifact 1: D14_Dashboard_Blueprint_Specification.md
+  Role: Master Technical Specification and Responsive Wireframes (22 Sections)
+  Size: 84,909 bytes
+  SHA-256: 363e3a94ef7d345b694009f96d96f61437f7f19b7ae118a31c8fbfc5c3d04cbc
+
+Artifact 2: D14_Dashboard_Inventory_and_Widget_Matrix.csv
+  Role: Structured Widget Register (80 Unique Widgets across 7 Dashboards, 14 Columns)
+  Size: 32,212 bytes
+  SHA-256: beb392eacd010b5cc6b04609eb67e4cadbd184ec06944c9a8d8201b3369f4856
+
+Artifact 3: D14_Source_Integrity_Manifest.txt
+  Role: Cryptographic Verification Manifest & Provenance Record
+  Note: Final byte size and self-integrity SHA-256 calculated upon file write.
+
+--- 2. INPUT SIMULATED SOURCE DATASETS ---
+File: source datasets\VELOOP_Simulated_User_Behavior_1000.xlsx
+  Size: 6,392,144 bytes
+  SHA-256: 8a5fce38592e7256559799dafdc0f49bb82cfd9fc75a94e539c99f6518aef86f
+  Status: READ-ONLY (100% Bit-Identical)
+
+File: source datasets\VELoop_Rewards_Data_01.xlsx
+  Size: 359,102 bytes
+  SHA-256: 3c7a96cec2e9d3108427ce671b1c9e4f735be416588a70cb768ab238281e0c51
+  Status: READ-ONLY (100% Bit-Identical)
+
+--- 3. LOCKED UPSTREAM GOVERNANCE & DELIVERABLE DEPENDENCIES ---
+File: submission\11_kpi_catalogue\D11_KPI_Catalogue_v1.0_APPROVED.xlsx
+  Size: 26,347 bytes | SHA-256: f8fbdbfe175c27c746efb600dcb95bade627b0e27c8a58a635a3b79dcb4d9250
+  Status: Approved D11 KPI Catalogue (30 Approved Performance Indicators)
+
+File: submission\12_simulated_data_profiling\D12_Dataset_Profile_Summary.csv
+  Size: 1,785 bytes | SHA-256: 324dd6794d61a6948b0ea064f606a304f2a0a488a8254560bc85ec0ceac8ba15
+  Status: Approved D12 Profile Summary (103,651 Records across 9 Sheets)
+
+File: submission\12_simulated_data_profiling\D12_Data_Quality_Findings.csv
+  Size: 4,395 bytes | SHA-256: 474776ccaf86b37547807567891ce240866cf4bb1852712318e7a141feeaea90
+  Status: Approved D12 Profiling Findings Register
+
+File: submission\12_simulated_data_profiling\D12_Missing_Data_Gap_Register.csv
+  Size: 3,409 bytes | SHA-256: 9056e9e24d49bdb596d057bfd9f46c444760f4d31b11a1bdfe08614923e1cf97
+  Status: Approved D12 Gap Register (MDG-01 to MDG-04 Unsupplied Ledgers)
+
+File: submission\12_simulated_data_profiling\D12_Simulated_Data_Profiling_Report.md
+  Size: 36,059 bytes | SHA-256: 00e60c33c76e7d4c2b3db3a2cfd36f234ff1b9e31c14e933ead15c62b18b7544
+  Status: Approved D12 Master Profiling Report
+
+File: submission\13_data_quality_audit\D13_Data_Quality_Audit_Report.md
+  Size: 28,249 bytes | SHA-256: fd7c8270958accc28fa16480b301e47015427f7814c91f607249aaf51179cc79
+  Status: Approved & Closed D13 Master Audit Report
+
+File: submission\13_data_quality_audit\D13_Data_Quality_Findings_Register.csv
+  Size: 15,850 bytes | SHA-256: 4005963cc07dcab36a73ed208bc997e5cb14b22a951d9eb6ec134ea43a56cebf
+  Status: Approved & Closed D13 Findings Register (17 Findings)
+
+File: submission\13_data_quality_audit\D13_Data_Quality_Rule_Placement_Matrix.csv
+  Size: 7,141 bytes | SHA-256: 07defddd6f15488cf0f8db967a9b2c461de78b53320ed594ef408c151725a378
+  Status: Approved & Closed D13 Placement Matrix (RUL-017 Presentation Rule)
+
+File: submission\13_data_quality_audit\D13_Messy_Data_Reconciliation_Matrix.csv
+  Size: 4,356 bytes | SHA-256: 8e935be906c9133fac6d60dc0e9b3e00aacae4cf7b85ca9d7715e08976d6a676
+  Status: Approved & Closed D13 Reconciliation Matrix (20 Cell Defect Audit)
+
+--- 4. LOCKED D01–D10 FOUNDATIONAL DELIVERABLES ---
+RULE: Strict Read-Only. Verified 100% bit-identical across all 21 foundational artifacts:
+- D02 Product Data Audit (1 file)
+- D03 Data Coverage Matrix & Gaps (2 files)
+- D04 User Analytics Specification (1 file)
+- D05 Earning Analytics Specification (3 files: Spec, SE1, SE2)
+- D06 Wallet & Withdrawal Specification (2 files: Spec, SF1)
+- D07 Referral Analytics Specification (2 files: Spec, SG1)
+- D08 Event Tracking Plan (2 files: Workbook, SH1)
+- D09 Data Dictionary (1 file: Workbook)
+- D10 Logical Data Model (6 files: Review Bundle, Diagrams, Spec)
+
+--- 5. VERIFICATION METHODOLOGY & COMPLIANCE STATEMENTS ---
+1. Immutability Verification: All predecessor deliverables (D01–D13), source workbooks,
+   and project governance registers were maintained strictly READ-ONLY.
+2. Synthetic Data Classification: All telemetry models, baselines, and visual components
+   derived from the supplied datasets are explicitly classified as 'SIMULATED DATA - SYNTHETIC'
+   in full compliance with Rule RUL-017.
+3. No Data Fabrication: In accordance with D12 MDG-01 through MDG-04, no financial ledger
+   transactions, withdrawal requests, or referral graph edges were fabricated.
+   Dashboards SO5, SO6, and SO7 are designed strictly as Proposed Production Specifications.
+4. Self-Integrity Verification: The SHA-256 checksum and size of this manifest are
+   calculated immediately following file write and recorded in the D14 execution report.
+================================================================================

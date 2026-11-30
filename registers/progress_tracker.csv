@@ -18,9 +18,9 @@
 17,Logical data model,Define entities and primary keys,10; SI1,10,09,Not started,,Start with required entities
 18,Logical data model,Document foreign keys relationships and ER diagram,10; SJ1; SK1,10,Day 17,Not started,,Diagram must be engineer-readable
 19,KPI catalogue,Define 30+ reproducible KPIs,11,11,08–10,Not started,,No fictional targets or company results
-20,Simulated data,Profile supplied datasets and test relationships,12; SL1; SL2,12,09–11 and data,Blocked: data,,Dataset files have not been supplied
-21,Data quality,Audit Messy Data and document findings,13; SM1,13,12 and data,Blocked: data,,Count only observed records
-22,Dashboard blueprint,Specify seven dashboards and wireframes,14; SO1–SO7,14,11–13,Not started,,Specifications may precede final data validation
+20,Simulated data,Profile supplied datasets and test relationships,12; SL1; SL2,12,09–11 and data,Complete / Approved,2026-11-30,"Complete / Approved (30 November 2026); six D12 artifacts generated and independently verified (6/6 artifacts and SHA-256 hashes verified); correct profiled dataset total: 103,651 data rows; all source workbooks and D01–D11 protected files remained unchanged"
+21,Data quality,Audit Messy Data and document findings,13; SM1,13,12 and data,Complete / Approved,2026-11-30,"D13 Data Quality Audit completed; five artifacts verified; independent review passed 11/11 checks; Rule Placement Matrix normalized to the five canonical placement tiers."
+22,Dashboard blueprint,Specify seven dashboards and wireframes,14; SO1–SO7,14,11–13,Complete / Approved,2026-11-30,"D14 Dashboard Blueprint completed; three artifacts verified (Specification, Widget Matrix, Manifest); independent review passed 9/9 checks; Section 16 Item 3 micro-clarified and manifest synchronized."
 23,Developer handoff,Specify critical event payloads and tests,15; SP1,15,08,Not started,,Engineering acceptance tests must be testable
 24,Operating model,Pipeline governance controls and readiness assessment,16; 17; 18; SN1; SR1; ST1,16; 17; 18,10–13 and registers,Partially blocked: data,,Readiness evidence requires dataset findings
 25,Final consolidation,Backlog assumptions executive summary and final QA,19; 20; 01; 21,19; 20; 01; 21,02–20,Not started,,Executive Summary prepared after evidence findings risks and priorities

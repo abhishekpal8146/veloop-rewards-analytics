@@ -1,0 +1,10 @@
+Dataset_Name,Source_Workbook,Record_Count,Column_Count,Exact_Duplicate_Rows,Candidate_Key,Key_Is_Unique,Key_Null_Count,Columns_With_Nulls_Count,Total_Null_Cells,Overall_Null_Pct,Date_Min,Date_Max,Key_Entity_Represented
+Users_1000_Clean,VELoop_Rewards_Data_01.xlsx,1000,28,0,user_id,YES,0,3,1953,6.98%,2026-04-01 02:10:00,2026-09-17 10:08:00,users (demographics & account)
+Users_Messy_Audit,VELoop_Rewards_Data_01.xlsx,1008,28,8,user_id,NO,0,9,965,3.42%,2026-04-01 02:10:00,2026-09-17 10:08:00,users (audit / messy variant)
+01_Users_1000,VELOOP_Simulated_User_Behavior_1000.xlsx,1000,16,0,user_id,YES,0,1,846,5.29%,2026-04-01 02:00:41,2026-09-15 20:26:50,users (core user dimension)
+02_Sessions,VELOOP_Simulated_User_Behavior_1000.xlsx,7913,12,0,session_id,YES,0,0,0,0.0%,N/A,N/A,sessions (user engagement sessions)
+03_Feature_Events,VELOOP_Simulated_User_Behavior_1000.xlsx,35704,13,0,event_id,YES,0,0,0,0.0%,2026-04-02 20:14:31,2026-09-15 22:13:50,events (feature event telemetry)
+04_Daily_Activity,VELOOP_Simulated_User_Behavior_1000.xlsx,6667,17,0,Composite: user_id + activity_date,YES,0,0,0,0.0%,2026-04-02 00:00:00,2026-09-15 00:00:00,daily_activity (daily user rollup)
+05_Task_Activity,VELOOP_Simulated_User_Behavior_1000.xlsx,9846,12,0,activity_id,YES,0,2,10494,8.88%,2026-04-02 20:14:41,2026-09-15 21:59:48,task_activity (task engagement attempts)
+06_Milestones,VELOOP_Simulated_User_Behavior_1000.xlsx,4799,6,0,Composite: user_id + milestone_type + milestone_datetime,YES,0,1,40,0.14%,2026-04-02 08:18:00,2026-09-15 22:13:28,milestones (achievement progression)
+10_Event_Data_Quality_Audit,VELOOP_Simulated_User_Behavior_1000.xlsx,35714,13,10,event_id (injected duplicates),NO,0,0,0,0.0%,2026-04-02 20:14:31,2026-09-15 22:13:50,events (event quality audit variant)

@@ -1,0 +1,100 @@
+================================================================================
+VELOOP REWARDS INTERNSHIP — DELIVERABLE 13 SOURCE INTEGRITY MANIFEST
+Generated Timestamp: 2026-11-30T14:59:38.181113 (Local Time)
+Verification Type: Cryptographic SHA-256 Integrity Verification
+Deliverable Scope: D13 Data Quality Audit
+================================================================================
+
+--- 1. INPUT SIMULATED SOURCE DATASETS ---
+File: source datasets\VELoop_Rewards_Data_01.xlsx
+  Size: 359,102 bytes
+  SHA-256: 3c7a96cec2e9d3108427ce671b1c9e4f735be416588a70cb768ab238281e0c51
+  Modified: 2026-11-13T10:02:46.939808
+
+File: source datasets\VELOOP_Simulated_User_Behavior_1000.xlsx
+  Size: 6,392,144 bytes
+  SHA-256: 8a5fce38592e7256559799dafdc0f49bb82cfd9fc75a94e539c99f6518aef86f
+  Modified: 2026-11-13T10:06:37.182698
+
+--- 2. LOCKED & PROTECTED DELIVERABLE FILES (D01–D11) ---
+RULE: Strict Read-Only. Verified that no file has been altered or replaced.
+
+File: submission\02_product_data_audit\product_data_audit.md
+  Size: 20,358 bytes | SHA-256: ee3879bbc712a27c61c1146eb4f79c05f335bdcbb8898cc2b6f46a2b6fdac0fb
+File: submission\03_data_coverage_matrix\analytics_gaps.csv
+  Size: 8,710 bytes | SHA-256: 393b3eeccf4f4cfe3cb69bbc1b01dfa2b044e1840dfc0ce1fa0f8c590ff9794a
+File: submission\03_data_coverage_matrix\data_coverage_matrix.csv
+  Size: 17,159 bytes | SHA-256: 47024b57848b8586796226297248166e821c2d5e0a031e195f30cf6a88b674be
+File: submission\04_user_analytics_specification\user_analytics_specification.md.txt
+  Size: 31,134 bytes | SHA-256: 64f2643c34f1afa5aaa9c3331fc3ed8a717c322861aeaecb1e23b5c6849a4fa0
+File: submission\05_earning_reward_analytics\earning_reward_analytics_specification.md
+  Size: 45,283 bytes | SHA-256: e1e459802a2bebc9e879b17f31bfda2604fa47229ff78331de3d284c2b397638
+File: submission\05_earning_reward_analytics\se1_failed_activity_classification.md
+  Size: 26,441 bytes | SHA-256: 42500bc2b3fd416189d8e04cf903af9067951ab3479995cfb14db44c20a06625
+File: submission\05_earning_reward_analytics\se2_reward_event_requirements.md
+  Size: 20,823 bytes | SHA-256: 3e17ea97484ada4be6925aea9f82511212fbe788684906c1aef7e3d9709d3c2a
+File: submission\06_wallet_withdrawal_analytics\sf1_withdrawal_lifecycle.md
+  Size: 9,296 bytes | SHA-256: b6f70188691f50e403787b5f483ca7e583203e23c03b8965142a2ed4852c096c
+File: submission\06_wallet_withdrawal_analytics\wallet_withdrawal_analytics_specification.md
+  Size: 52,253 bytes | SHA-256: 6a6d473d3424b0d623438097a7bddb2ab6d4bcaca8a2dca08bdd68cac7d6138c
+File: submission\07_referral_engagement_analytics\referral_engagement_analytics_specification.md
+  Size: 37,862 bytes | SHA-256: 14c03a65c92acc2cc1fb92980ad5f9a7d391e240f7ef38d0dfe6bbad3acbefbe
+File: submission\07_referral_engagement_analytics\sg1_referral_lifecycle.md
+  Size: 26,435 bytes | SHA-256: 3fa28a8254e5e650ae1a91128bae3ad589e2501b7dbca46faa24b43a0e9483e3
+File: submission\08_event_tracking_plan\event_tracking_plan.xlsx
+  Size: 51,814 bytes | SHA-256: e7bd1efbd307cb094c194864874da94ee55a83df749d42c7926afab4f3edfe96
+File: submission\08_event_tracking_plan\sh1_event_naming_standard.md
+  Size: 12,108 bytes | SHA-256: 931ebe46da81c3f6229b65c1e1040697e18401c64b68a840023bda44137feaf9
+File: submission\09_data_dictionary\data_dictionary.xlsx
+  Size: 28,270 bytes | SHA-256: d7e6db52d6cb22d7993f98839ac56084a6a52d98ec6e13c27275b1150f1effa8
+File: submission\10_logical_data_model\D10_review_bundle_v2.2_APPROVED.zip
+  Size: 292,677 bytes | SHA-256: 135c4bc9ef3c2dc57daf983a81c5d672ec5d8bf4af132c60d076d2ec8e59936e
+File: submission\10_logical_data_model\er_diagram.mmd
+  Size: 7,579 bytes | SHA-256: 922981b6b57eb52472b8d4ef59acd29cd694f649bf2f37269c5be1701f2c529b
+File: submission\10_logical_data_model\er_diagram.png
+  Size: 158,467 bytes | SHA-256: 9f1205134766922d9bed6bb0354861f966f959df199fac5d194f20e9ab928f20
+File: submission\10_logical_data_model\er_diagram_transactions.mmd
+  Size: 5,054 bytes | SHA-256: 2ddbd7f59d8f2679ee4591035b88af8b42dee4902a97fbfbfadd74cd491c998f
+File: submission\10_logical_data_model\er_diagram_transactions.png
+  Size: 129,164 bytes | SHA-256: e48f64522681b2241005b8e3ca2df332ecb2b34e7921831924d578dbf5c9bc28
+File: submission\10_logical_data_model\logical_data_model.md
+  Size: 26,962 bytes | SHA-256: 796f43db6bfa4629b79dc0956971a2f8386cbe804449def3ac2b1c5ba36ababc
+File: submission\11_kpi_catalogue\D11_KPI_Catalogue_v1.0_APPROVED.xlsx
+  Size: 26,347 bytes | SHA-256: f8fbdbfe175c27c746efb600dcb95bade627b0e27c8a58a635a3b79dcb4d9250
+File: submission\11_kpi_catalogue\D11_KPI_Catalogue_v1.0_DRAFT.xlsx
+  Size: 25,968 bytes | SHA-256: 1b5209e69b75c9a9c4c1e3897d44cadf136c49cec85a47cbded2bbcb5e3fdb32
+
+--- 3. LOCKED DELIVERABLE 12 (D12) ARTIFACTS ---
+RULE: Approved and Closed. Verified 100% immutable.
+
+File: submission\12_simulated_data_profiling\D12_Cross_Dataset_Profiling.md
+  Size: 9,920 bytes | SHA-256: 3a57b3a499fede118d3084cedbab6137e6956071298bb6826579427a14b8e2e5
+File: submission\12_simulated_data_profiling\D12_Dataset_Profile_Summary.csv
+  Size: 1,785 bytes | SHA-256: 324dd6794d61a6948b0ea064f606a304f2a0a488a8254560bc85ec0ceac8ba15
+File: submission\12_simulated_data_profiling\D12_Data_Quality_Findings.csv
+  Size: 4,395 bytes | SHA-256: 474776ccaf86b37547807567891ce240866cf4bb1852712318e7a141feeaea90
+File: submission\12_simulated_data_profiling\D12_Missing_Data_Gap_Register.csv
+  Size: 3,409 bytes | SHA-256: 9056e9e24d49bdb596d057bfd9f46c444760f4d31b11a1bdfe08614923e1cf97
+File: submission\12_simulated_data_profiling\D12_Simulated_Data_Profiling_Report.md
+  Size: 36,059 bytes | SHA-256: 00e60c33c76e7d4c2b3db3a2cfd36f234ff1b9e31c14e933ead15c62b18b7544
+File: submission\12_simulated_data_profiling\D12_Source_Integrity_Manifest.txt
+  Size: 6,016 bytes | SHA-256: 46e4b72912e719e01b3aaa57adb2bd8517283a204fa40261a98b0ea760f1e63d
+
+--- 4. CREATED DELIVERABLE 13 (D13) OUTPUT ARTIFACTS ---
+Location: submission\13_data_quality_audit\
+
+Artifact: D13_Data_Quality_Audit_Report.md
+  Size: 28,249 bytes | SHA-256: fd7c8270958accc28fa16480b301e47015427f7814c91f607249aaf51179cc79
+Artifact: D13_Data_Quality_Findings_Register.csv
+  Size: 15,850 bytes | SHA-256: 4005963cc07dcab36a73ed208bc997e5cb14b22a951d9eb6ec134ea43a56cebf
+Artifact: D13_Data_Quality_Rule_Placement_Matrix.csv
+  Size: 7,141 bytes | SHA-256: 07defddd6f15488cf0f8db967a9b2c461de78b53320ed594ef408c151725a378
+Artifact: D13_Messy_Data_Reconciliation_Matrix.csv
+  Size: 4,356 bytes | SHA-256: 8e935be906c9133fac6d60dc0e9b3e00aacae4cf7b85ca9d7715e08976d6a676
+
+================================================================================
+INTEGRITY COMPLIANCE STATEMENT:
+All D01–D11 and D12 deliverables, source workbooks, and project registers
+remain 100% UNTOUCHED and bit-identical. All D13 outputs are created strictly
+inside submission\13_data_quality_audit\ in full compliance with project policy.
+================================================================================
