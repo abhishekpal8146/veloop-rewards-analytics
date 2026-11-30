@@ -73,6 +73,17 @@ no performance, success-rate, revenue, or retention figure may be derived from t
 | SE2 | Reward-Event Requirements (supports D05) | [`submission/05_earning_reward_analytics/se2_reward_event_requirements.md`](submission/05_earning_reward_analytics/se2_reward_event_requirements.md) |
 | D06 | Wallet & Withdrawal Analytics Specification | [`submission/06_wallet_withdrawal_analytics/wallet_withdrawal_analytics_specification.md`](submission/06_wallet_withdrawal_analytics/wallet_withdrawal_analytics_specification.md) |
 | SF1 | Withdrawal Lifecycle (supports D06) | [`submission/06_wallet_withdrawal_analytics/sf1_withdrawal_lifecycle.md`](submission/06_wallet_withdrawal_analytics/sf1_withdrawal_lifecycle.md) |
+| D07 | Referral & Engagement Analytics Specification | [`submission/07_referral_engagement_analytics/referral_engagement_analytics_specification.md`](submission/07_referral_engagement_analytics/referral_engagement_analytics_specification.md) |
+| SG1 | Referral Lifecycle (supports D07) | [`submission/07_referral_engagement_analytics/sg1_referral_lifecycle.md`](submission/07_referral_engagement_analytics/sg1_referral_lifecycle.md) |
+| D08 | Event Tracking Plan (44 events across 9 sheets) | [`submission/08_event_tracking_plan/event_tracking_plan.xlsx`](submission/08_event_tracking_plan/event_tracking_plan.xlsx) |
+| SH1 | Event Naming Standard (supports D08) | [`submission/08_event_tracking_plan/sh1_event_naming_standard.md`](submission/08_event_tracking_plan/sh1_event_naming_standard.md) |
+| D09 | Data Dictionary (92 documented attributes) | [`submission/09_data_dictionary/data_dictionary.xlsx`](submission/09_data_dictionary/data_dictionary.xlsx) |
+| D10 | Logical Data Model Specification | [`submission/10_logical_data_model/logical_data_model.md`](submission/10_logical_data_model/logical_data_model.md) |
+| — | ER Diagrams & Review Bundle (supports D10) | [`er_diagram.png`](submission/10_logical_data_model/er_diagram.png) · [`er_diagram.mmd`](submission/10_logical_data_model/er_diagram.mmd) · [`er_diagram_transactions.png`](submission/10_logical_data_model/er_diagram_transactions.png) · [`er_diagram_transactions.mmd`](submission/10_logical_data_model/er_diagram_transactions.mmd) · [`D10_review_bundle_v2.2_APPROVED.zip`](submission/10_logical_data_model/D10_review_bundle_v2.2_APPROVED.zip) |
+| D11 | KPI Catalogue (30 reproducible metrics) | [`submission/11_kpi_catalogue/D11_KPI_Catalogue_v1.0_APPROVED.xlsx`](submission/11_kpi_catalogue/D11_KPI_Catalogue_v1.0_APPROVED.xlsx) |
+| D12 | Simulated Data Profiling Report & Registers | [`submission/12_simulated_data_profiling/D12_Simulated_Data_Profiling_Report.md`](submission/12_simulated_data_profiling/D12_Simulated_Data_Profiling_Report.md) · [`D12_Cross_Dataset_Profiling.md`](submission/12_simulated_data_profiling/D12_Cross_Dataset_Profiling.md) · [`D12_Dataset_Profile_Summary.csv`](submission/12_simulated_data_profiling/D12_Dataset_Profile_Summary.csv) · [`D12_Data_Quality_Findings.csv`](submission/12_simulated_data_profiling/D12_Data_Quality_Findings.csv) · [`D12_Missing_Data_Gap_Register.csv`](submission/12_simulated_data_profiling/D12_Missing_Data_Gap_Register.csv) · [`D12_Source_Integrity_Manifest.txt`](submission/12_simulated_data_profiling/D12_Source_Integrity_Manifest.txt) |
+| D13 | Data Quality Audit Report & Registers | [`submission/13_data_quality_audit/D13_Data_Quality_Audit_Report.md`](submission/13_data_quality_audit/D13_Data_Quality_Audit_Report.md) · [`D13_Data_Quality_Findings_Register.csv`](submission/13_data_quality_audit/D13_Data_Quality_Findings_Register.csv) · [`D13_Data_Quality_Rule_Placement_Matrix.csv`](submission/13_data_quality_audit/D13_Data_Quality_Rule_Placement_Matrix.csv) · [`D13_Messy_Data_Reconciliation_Matrix.csv`](submission/13_data_quality_audit/D13_Messy_Data_Reconciliation_Matrix.csv) · [`D13_Source_Integrity_Manifest.txt`](submission/13_data_quality_audit/D13_Source_Integrity_Manifest.txt) |
+| D14 | Dashboard Blueprint Specification & Wireframes | [`submission/14_dashboard_blueprint/D14_Dashboard_Blueprint_Specification.md`](submission/14_dashboard_blueprint/D14_Dashboard_Blueprint_Specification.md) · [`D14_Dashboard_Inventory_and_Widget_Matrix.csv`](submission/14_dashboard_blueprint/D14_Dashboard_Inventory_and_Widget_Matrix.csv) · [`D14_Source_Integrity_Manifest.txt`](submission/14_dashboard_blueprint/D14_Source_Integrity_Manifest.txt) |
 
 Supporting project documents:
 
@@ -82,15 +93,14 @@ Supporting project documents:
 
 ## 5. Upcoming and pending deliverables
 
-Scheduled (not started): D01 Executive Summary (Days 24–25) · D07 Referral & Engagement Analytics ·
-D08 Event Tracking Plan · D09 Data Dictionary · D10 Logical Data Model · D11 KPI Catalogue ·
-D14 Dashboard Blueprint · D15 Developer Analytics Handoff · D16 Data Pipeline Proposal ·
-D17 Privacy & Governance Proposal · D18 Analytics Readiness Assessment (partially blocked) ·
-D19 Assumption & Verification Register (template exists) · D20 Implementation Backlog ·
-D21 Final Consolidated Report.
+The genuinely pending deliverables are structured as follows:
 
-Blocked pending the supplied dataset: **D12 Simulated Data Profiling**, **D13 Data Quality Audit**
-(tracker Days 20–21, status "Blocked: data"), with partial impact on D18 and D24 governance outputs.
+- **D01 — Executive Summary:** Intentionally scheduled for the final project days (Days 24–25) as a capstone cross-deliverable synthesis, to be produced once all preceding deliverables (D02–D20) are finalized.
+- **D15 — Developer Analytics Handoff:** Day 23 engineering specifications and event payload contracts — **not started**.
+- **D16–D18 — Governance and Readiness Deliverables:** Day 24 operating model (D16 Data Pipeline Proposal, D17 Privacy & Governance Proposal, D18 Analytics Readiness Assessment) — **scheduled and ready for discovery** following completion of D12 profiling and D13 quality audit outputs.
+- **D19–D21 — Final Consolidation Deliverables:** Day 25 closeout outputs (D19 Assumption & Verification Register, D20 Implementation Backlog, D21 Final Consolidated Report) — **pending**.
+
+*(Note: Deliverables D12 Simulated Data Profiling and D13 Data Quality Audit were previously flagged as blocked pending dataset delivery; both have been fully executed, independently audited, approved, and formally closed).*
 
 ## 6. Repository structure
 
@@ -166,11 +176,27 @@ Stage-3 engineering review.
   as such (ASM-008).
 - The simulated workbooks include one anomalous `xp_balance` value (`-0.1`), logged for D13 rather
   than silently corrected.
-- Deliverable dates reflect the tracker; no approval dates are recorded because none exist.
+- Deliverable dates and approval states reflect the progress tracker; completed deliverables (D02–D14) record verified completion and approval dates.
 
 ## 12. Navigation for reviewers
 
-1. Start with the [review-day summary](docs/review_day_submission_summary.md) for cycle context.
-2. Read [D02](submission/02_product_data_audit/product_data_audit.md) → [D03](submission/03_data_coverage_matrix/data_coverage_matrix.csv) for the product and gap baseline.
-3. Review the analytics specifications: [D04](submission/04_user_analytics_specification/user_analytics_specification.md.txt) → [D05](submission/05_earning_reward_analytics/earning_reward_analytics_specification.md) → [D06](submission/06_wallet_withdrawal_analytics/wallet_withdrawal_analytics_specification.md), with supporting artifacts [SE1](submission/05_earning_reward_analytics/se1_failed_activity_classification.md), [SE2](submission/05_earning_reward_analytics/se2_reward_event_requirements.md), [SF1](submission/06_wallet_withdrawal_analytics/sf1_withdrawal_lifecycle.md).
-4. Check live status in the [progress tracker](registers/progress_tracker.csv) and open questions in each deliverable's §12 (OQ tables).
+Reviewers can follow this chronological, dependency-driven reading sequence through the completed deliverables (D02–D14):
+
+1. **Context & Scaffolding:** Start with the [review-day summary](docs/review_day_submission_summary.md) and [requirements register](docs/requirements_and_deliverable_register.md) for project scope and control baselines.
+2. **Product Baseline & Gaps:** Read [D02 Product Data Audit](submission/02_product_data_audit/product_data_audit.md) → [D03 Data Coverage Matrix](submission/03_data_coverage_matrix/data_coverage_matrix.csv) (with [analytics_gaps.csv](submission/03_data_coverage_matrix/analytics_gaps.csv)) for mapped features and 12 prioritized analytics gaps.
+3. **Core Analytics Specifications (Work Packages B–E):**
+   - User Analytics: [D04 Specification](submission/04_user_analytics_specification/user_analytics_specification.md.txt) (identity requirements & B1–B2 specifications).
+   - Earning & Rewards: [D05 Specification](submission/05_earning_reward_analytics/earning_reward_analytics_specification.md) with [SE1 Failure Classification](submission/05_earning_reward_analytics/se1_failed_activity_classification.md) and [SE2 Reward Events](submission/05_earning_reward_analytics/se2_reward_event_requirements.md).
+   - Wallet & Withdrawals: [D06 Specification](submission/06_wallet_withdrawal_analytics/wallet_withdrawal_analytics_specification.md) with [SF1 Withdrawal Lifecycle](submission/06_wallet_withdrawal_analytics/sf1_withdrawal_lifecycle.md).
+   - Referrals & Engagement: [D07 Specification](submission/07_referral_engagement_analytics/referral_engagement_analytics_specification.md) with [SG1 Referral Lifecycle](submission/07_referral_engagement_analytics/sg1_referral_lifecycle.md).
+4. **Data Infrastructure & Data Models (Work Packages F–H):**
+   - Event Tracking: [D08 Event Tracking Plan](submission/08_event_tracking_plan/event_tracking_plan.xlsx) (44 events) with [SH1 Event Naming Standard](submission/08_event_tracking_plan/sh1_event_naming_standard.md).
+   - Data Dictionary: [D09 Data Dictionary](submission/09_data_dictionary/data_dictionary.xlsx) (92 comprehensive data attributes).
+   - Logical Data Model: [D10 Logical Data Model](submission/10_logical_data_model/logical_data_model.md) with [Full ER Diagram](submission/10_logical_data_model/er_diagram.png) and [Financial Sub-model](submission/10_logical_data_model/er_diagram_transactions.png).
+5. **KPI Framework & Data Profiling:**
+   - KPI Catalogue: [D11 KPI Catalogue](submission/11_kpi_catalogue/D11_KPI_Catalogue_v1.0_APPROVED.xlsx) (30 reproducible metrics across earning, withdrawals, engagement, and growth).
+   - Simulated Data Profiling: [D12 Master Profiling Report](submission/12_simulated_data_profiling/D12_Simulated_Data_Profiling_Report.md), [Cross-Dataset Analysis](submission/12_simulated_data_profiling/D12_Cross_Dataset_Profiling.md), and [Dataset Profile Summary](submission/12_simulated_data_profiling/D12_Dataset_Profile_Summary.csv) (103,651 profiled records).
+   - Data Quality Audit: [D13 Data Quality Audit Report](submission/13_data_quality_audit/D13_Data_Quality_Audit_Report.md), [Findings Register](submission/13_data_quality_audit/D13_Data_Quality_Findings_Register.csv), and [Normalized Rule Placement Matrix](submission/13_data_quality_audit/D13_Data_Quality_Rule_Placement_Matrix.csv).
+6. **Visualization Blueprint:**
+   - Dashboard Blueprint: [D14 Master Specification & Technical Wireframes](submission/14_dashboard_blueprint/D14_Dashboard_Blueprint_Specification.md) (Seven Functional Dashboards SO1–SO7) and [D14 Widget Matrix](submission/14_dashboard_blueprint/D14_Dashboard_Inventory_and_Widget_Matrix.csv) (80 unique widgets).
+7. **Governance & Audit Trail:** Check live delivery status and independent audit sign-offs in [progress_tracker.csv](registers/progress_tracker.csv) and [requirements_and_deliverable_register.md](docs/requirements_and_deliverable_register.md).
