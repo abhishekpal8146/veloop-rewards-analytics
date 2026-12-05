@@ -1,0 +1,23 @@
+VELOOP REWARDS ANALYTICS — D21 SOURCE INTEGRITY MANIFEST
+Generated: 2026-12-05T11:02:02+05:30
+Scope: submission/21_final_report/ (D21 Final Consolidated Report)
+
+1. DELIVERABLE FILES (VERIFIED ON DISK)
+--------------------------------------------------------------------------------
+Relative Path | Size (Bytes) | SHA-256
+submission/21_final_report/D21_Final_Consolidated_Report.md | 33034 | EB5E8FCDEF3A0C26EDD83F06E4C10363F6DDC06A7A725191E2152B31DEB5ED53
+submission/21_final_report/D21_Final_Consolidated_Report.pdf | 1024321 | 8F9DEA22FD6F2DC116649A745C55A3D7A5EC3EDC987CDDF398E48B196AF8658B
+submission/21_final_report/D21_Source_Integrity_Manifest.txt | (Self-referential hash omitted) | (Not self-hashed)
+
+2. AUDIT & INTEGRITY SUMMARY
+--------------------------------------------------------------------------------
+- Markdown Sections Verified: A through U (21/21 sections present)
+- Deliverable Index Verified: D01 through D21 (21/21 entries, canonical paths only, D01 listed as standalone Complete)
+- PDF Render Verified: 10 pages, valid %PDF-1.x header
+- Canonical Submission Folders: 21 folders (01 through 21, zero duplicates)
+
+3. DATA INTEGRITY & GOVERNANCE NOTICE (RUL-017)
+--------------------------------------------------------------------------------
+- All profiled behavioral and audit datasets are SIMULATED DATA - SYNTHETIC.
+- Production readiness is NOT confirmed (D18 Design 4.31 / 5.0 vs Production 0.44 / 5.0).
+- Project is NOT marked formally approved; pending internship evaluation & stakeholder verification.

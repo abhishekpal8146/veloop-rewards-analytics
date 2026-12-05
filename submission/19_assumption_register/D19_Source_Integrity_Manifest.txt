@@ -1,0 +1,83 @@
+================================================================================
+DELIVERABLE 19 (D19) - SOURCE INTEGRITY & PROTECTION MANIFEST
+================================================================================
+Manifest Creation Timestamp: 2026-12-05T10:35:27.377879
+Scope: Local Workspace Only (C:\Users\Abhishek pal\OneDrive\Documents\VEloop Internship)
+Deliverable: D19 - Assumption & Verification Register
+
+1. D19 DELIVERABLE ARTIFACTS (LIVE HASHES COMPUTED FROM DISK)
+--------------------------------------------------------------------------------
+File: submission/19_assumption_register/D19_Assumption_Verification_Summary.md | Size: 4277 bytes | SHA-256: cdd0c071b9e8339045b88e70fc8625d4dc4b05e6f1b71f5d0138b37ab166e012
+File: submission/19_assumption_register/D19_Assumption_and_Verification_Register.csv | Size: 33932 bytes | SHA-256: 81b34fdd58ce67c6ad87d923556bf86469ffb3eb9be1d02c8b3858527eab81b6
+File: submission/19_assumption_register/D19_Source_Integrity_Manifest.txt | Size: (self-referential) | SHA-256: (self-referential - excluded from internal SHA-256)
+
+2. SYNTHETIC DATA & PROTECTION STATEMENT
+--------------------------------------------------------------------------------
+- Supplied datasets remain SIMULATED DATA - SYNTHETIC (RUL-017).
+- Zero existing registers (registers/assumption_and_verification_register.csv,
+  registers/source_and_verification_register.csv, registers/progress_tracker.csv)
+  were overwritten or modified.
+
+3. PROTECTED UPSTREAM FILES BASELINE (D01-D18, REGISTERS, DOCS, SOURCE DATASETS)
+--------------------------------------------------------------------------------
+Total Protected Files Recorded: 56
+Protection Status: D01-D18, registers, trackers, docs, and source workbooks were
+                   NOT modified during D19 creation.
+Git/GitHub Status: Zero Git commands or remote GitHub interactions performed.
+
+docs/plans/2026-11-10-stage-1-scaffolding-plan.md | 1374 bytes | 467b4bdce5905b3cc3ab888bb6b74bf7c0b1956acd1ad36b92d5c1493c2948b4
+docs/requirements_and_deliverable_register.md | 8589 bytes | e725c38a22972903b3eb58397ea4e3552343153f7d579e0d5765787e7d0ad1a2
+docs/review_day_submission_summary.md | 9583 bytes | 98de89c916a758f1c7a739764979ab0fc57c27550d17d17fd601cce174aa97b2
+registers/assumption_and_verification_register.csv | 6271 bytes | 39d8b6383337ee00de61cb94731104546b10f297648fdfd010aaf869c75f587f
+registers/progress_tracker.csv | 5029 bytes | 3338fbfb132944c661ff87d6aff99bc64102150532b5af9fd001740fab1ff6c9
+registers/source_and_verification_register.csv | 9000 bytes | 1540f22cdb1c37a0b1980fb288cbcb0bb9d79206b57cdf978b9d40c1cb2751aa
+source datasets/VELOOP_Simulated_User_Behavior_1000.xlsx | 6392144 bytes | 8a5fce38592e7256559799dafdc0f49bb82cfd9fc75a94e539c99f6518aef86f
+source datasets/VELoop_Rewards_Data_01.xlsx | 359102 bytes | 3c7a96cec2e9d3108427ce671b1c9e4f735be416588a70cb768ab238281e0c51
+submission/02_product_data_audit/product_data_audit.md | 20358 bytes | ee3879bbc712a27c61c1146eb4f79c05f335bdcbb8898cc2b6f46a2b6fdac0fb
+submission/03_data_coverage_matrix/analytics_gaps.csv | 8710 bytes | 393b3eeccf4f4cfe3cb69bbc1b01dfa2b044e1840dfc0ce1fa0f8c590ff9794a
+submission/03_data_coverage_matrix/data_coverage_matrix.csv | 17159 bytes | 47024b57848b8586796226297248166e821c2d5e0a031e195f30cf6a88b674be
+submission/04_user_analytics_specification/user_analytics_specification.md.txt | 31134 bytes | 64f2643c34f1afa5aaa9c3331fc3ed8a717c322861aeaecb1e23b5c6849a4fa0
+submission/05_earning_reward_analytics/earning_reward_analytics_specification.md | 45283 bytes | e1e459802a2bebc9e879b17f31bfda2604fa47229ff78331de3d284c2b397638
+submission/05_earning_reward_analytics/se1_failed_activity_classification.md | 26441 bytes | 42500bc2b3fd416189d8e04cf903af9067951ab3479995cfb14db44c20a06625
+submission/05_earning_reward_analytics/se2_reward_event_requirements.md | 20823 bytes | 3e17ea97484ada4be6925aea9f82511212fbe788684906c1aef7e3d9709d3c2a
+submission/06_wallet_withdrawal_analytics/sf1_withdrawal_lifecycle.md | 9296 bytes | b6f70188691f50e403787b5f483ca7e583203e23c03b8965142a2ed4852c096c
+submission/06_wallet_withdrawal_analytics/wallet_withdrawal_analytics_specification.md | 52253 bytes | 6a6d473d3424b0d623438097a7bddb2ab6d4bcaca8a2dca08bdd68cac7d6138c
+submission/07_referral_engagement_analytics/referral_engagement_analytics_specification.md | 37862 bytes | 14c03a65c92acc2cc1fb92980ad5f9a7d391e240f7ef38d0dfe6bbad3acbefbe
+submission/07_referral_engagement_analytics/sg1_referral_lifecycle.md | 26435 bytes | 3fa28a8254e5e650ae1a91128bae3ad589e2501b7dbca46faa24b43a0e9483e3
+submission/08_event_tracking_plan/event_tracking_plan.xlsx | 51814 bytes | e7bd1efbd307cb094c194864874da94ee55a83df749d42c7926afab4f3edfe96
+submission/08_event_tracking_plan/sh1_event_naming_standard.md | 12108 bytes | 931ebe46da81c3f6229b65c1e1040697e18401c64b68a840023bda44137feaf9
+submission/09_data_dictionary/data_dictionary.xlsx | 28270 bytes | d7e6db52d6cb22d7993f98839ac56084a6a52d98ec6e13c27275b1150f1effa8
+submission/10_logical_data_model/D10_review_bundle_v2.2_APPROVED.zip | 292677 bytes | 135c4bc9ef3c2dc57daf983a81c5d672ec5d8bf4af132c60d076d2ec8e59936e
+submission/10_logical_data_model/er_diagram.mmd | 7579 bytes | 922981b6b57eb52472b8d4ef59acd29cd694f649bf2f37269c5be1701f2c529b
+submission/10_logical_data_model/er_diagram.png | 158467 bytes | 9f1205134766922d9bed6bb0354861f966f959df199fac5d194f20e9ab928f20
+submission/10_logical_data_model/er_diagram_transactions.mmd | 5054 bytes | 2ddbd7f59d8f2679ee4591035b88af8b42dee4902a97fbfbfadd74cd491c998f
+submission/10_logical_data_model/er_diagram_transactions.png | 129164 bytes | e48f64522681b2241005b8e3ca2df332ecb2b34e7921831924d578dbf5c9bc28
+submission/10_logical_data_model/logical_data_model.md | 26962 bytes | 796f43db6bfa4629b79dc0956971a2f8386cbe804449def3ac2b1c5ba36ababc
+submission/11_kpi_catalogue/D11_KPI_Catalogue_v1.0_APPROVED.xlsx | 26347 bytes | f8fbdbfe175c27c746efb600dcb95bade627b0e27c8a58a635a3b79dcb4d9250
+submission/11_kpi_catalogue/D11_KPI_Catalogue_v1.0_DRAFT.xlsx | 25968 bytes | 1b5209e69b75c9a9c4c1e3897d44cadf136c49cec85a47cbded2bbcb5e3fdb32
+submission/12_simulated_data_profiling/D12_Cross_Dataset_Profiling.md | 9920 bytes | 3a57b3a499fede118d3084cedbab6137e6956071298bb6826579427a14b8e2e5
+submission/12_simulated_data_profiling/D12_Data_Quality_Findings.csv | 4395 bytes | 474776ccaf86b37547807567891ce240866cf4bb1852712318e7a141feeaea90
+submission/12_simulated_data_profiling/D12_Dataset_Profile_Summary.csv | 1785 bytes | 324dd6794d61a6948b0ea064f606a304f2a0a488a8254560bc85ec0ceac8ba15
+submission/12_simulated_data_profiling/D12_Missing_Data_Gap_Register.csv | 3409 bytes | 9056e9e24d49bdb596d057bfd9f46c444760f4d31b11a1bdfe08614923e1cf97
+submission/12_simulated_data_profiling/D12_Simulated_Data_Profiling_Report.md | 36059 bytes | 00e60c33c76e7d4c2b3db3a2cfd36f234ff1b9e31c14e933ead15c62b18b7544
+submission/12_simulated_data_profiling/D12_Source_Integrity_Manifest.txt | 6016 bytes | 46e4b72912e719e01b3aaa57adb2bd8517283a204fa40261a98b0ea760f1e63d
+submission/13_data_quality_audit/D13_Data_Quality_Audit_Report.md | 28249 bytes | fd7c8270958accc28fa16480b301e47015427f7814c91f607249aaf51179cc79
+submission/13_data_quality_audit/D13_Data_Quality_Findings_Register.csv | 15850 bytes | 4005963cc07dcab36a73ed208bc997e5cb14b22a951d9eb6ec134ea43a56cebf
+submission/13_data_quality_audit/D13_Data_Quality_Rule_Placement_Matrix.csv | 7141 bytes | 07defddd6f15488cf0f8db967a9b2c461de78b53320ed594ef408c151725a378
+submission/13_data_quality_audit/D13_Messy_Data_Reconciliation_Matrix.csv | 4356 bytes | 8e935be906c9133fac6d60dc0e9b3e00aacae4cf7b85ca9d7715e08976d6a676
+submission/13_data_quality_audit/D13_Source_Integrity_Manifest.txt | 7040 bytes | 75921a3088da2091fc5d0b8dd320089f433a2b45890c868e6a738b94e0f7dcc9
+submission/14_dashboard_blueprint/D14_Dashboard_Blueprint_Specification.md | 84909 bytes | 363e3a94ef7d345b694009f96d96f61437f7f19b7ae118a31c8fbfc5c3d04cbc
+submission/14_dashboard_blueprint/D14_Dashboard_Inventory_and_Widget_Matrix.csv | 32212 bytes | beb392eacd010b5cc6b04609eb67e4cadbd184ec06944c9a8d8201b3369f4856
+submission/14_dashboard_blueprint/D14_Source_Integrity_Manifest.txt | 5574 bytes | 58e48c514da268cda84a5192506bf090e9781af5b82dc025338d62fb97b96f19
+submission/15_developer_handoff/D15_Developer_Analytics_Handoff.md | 38196 bytes | f0bb70517a1d502281eb406def7735629bfa35b982787792b7e2da7f7056cd8d
+submission/15_developer_handoff/D15_Source_Integrity_Manifest.txt | 19134 bytes | ac4fb41e22b8ea9347332ccab13741f24828a5265f3b6dceda0b3c98a081dc77
+submission/15_developer_handoff/sp1_critical_event_payloads.md | 60940 bytes | 70d61a2205ec88a29921223b7d2f469e797fc532bb9eeefa9f5df7e03326f8ee
+submission/16_data_pipeline_proposal/D16_Data_Pipeline_Proposal.md | 25070 bytes | 13f1d5b9954905f9203d5ce39261b1d25c153d6062f1c18609ac76f704f2b61f
+submission/16_data_pipeline_proposal/D16_Source_Integrity_Manifest.txt | 9296 bytes | f540d2bb38bf16e8c62b0fdf91f4da66d147c50cd2657171a06b28670e897873
+submission/16_data_pipeline_proposal/d16_pipeline_architecture.mmd | 2017 bytes | 7c6898e30f0c249fc417ecd7e80a595386bd004f4ce6043058895d1578e20147
+submission/16_data_pipeline_proposal/d16_pipeline_architecture.png | 79614 bytes | 8db9531eece16df25832af4392e67601d35bf667c754705297df3af0bfe86945
+submission/16_data_pipeline_proposal/sq1_pipeline_component_register.csv | 12513 bytes | 31d90e02a616bc7e0e983125858981bf3b929199880b8319d87ba0dc64cbeb9a
+submission/17_privacy_governance/D17_Privacy_Governance_Proposal.md | 16884 bytes | 6f4a7e87435d5126bd79edba2970c1f54fda78cd34bbeaa6b588e42a54d317a9
+submission/18_analytics_readiness/D18_Analytics_Readiness_Assessment.md | 16026 bytes | 94285d7f59f6cf45a3c01ff52976a8f8fbe2b79f0f6396d1beebfb441d0a09fb
+submission/18_analytics_readiness/D18_Source_Integrity_Manifest.txt | 9686 bytes | 759a32338160b47e3ecaef4f5e4c6cbae4a9039af24ccb53906144a8cc7eded8
+submission/18_analytics_readiness/st1_evidence_based_scorecard.csv | 3145 bytes | 44d24d7b97a3d891c4737d0dca5d6f601c501c6774790dd87f49a52844ffc104

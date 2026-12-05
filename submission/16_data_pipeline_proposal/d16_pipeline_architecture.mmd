@@ -1,0 +1,41 @@
+flowchart LR
+    subgraph OPS["Authoritative Operational Systems (Engineering Owned)"]
+        AUTH["Auth & Identity DB (RUL-001)"]
+        TASK["Task & Offerwall Engine (D05)"]
+        LED["Financial Ledger Service (RUL-013, RUL-014, SE2 Idempotency)"]
+        WDR["Withdrawal Service (RUL-015, SF1 Adjudication)"]
+        REF["Referral & Fraud Service (RUL-005, RUL-016, SG1)"]
+        SDK["Client SDK & 3rd-Party Partner Webhooks"]
+        OP_REPLAY["Operational Ledger Replay (Authorized Engineering Only, SE2 Idempotency)"]
+    end
+
+    subgraph ING["Collection & Quarantine (Engineering + Data)"]
+        GATE["Event Collection & Schema Gate (D15 Envelope, RUL-003)"]
+        DLQ["Dead-Letter Queue (Malformed / RUL-003)"]
+        HOLD["Out-of-Order Hold Queue (SE2 5.1 Rule 3)"]
+    end
+
+    subgraph ANA["Analytics Data Pipeline (Data / Analytics Owned)"]
+        RAW["Immutable Raw / Bronze (All Receipts Incl. Malformed/Out-of-Order Where Feasible, Dup Metadata, Raw NULLs)"]
+        DEDUP["Downstream Telemetry Dedup (RUL-004 24h Window)"]
+        STG["Staging / Silver Layer (D10 Entities + D13 Quality Rules RUL-001–016)"]
+        GOLD["Curated / Gold Layer (D11 30 KPIs, SO1-SO7 Marts, Currency/Unit Isolation)"]
+        REC["Monitoring, Reconciliation & P0/P1/P2 Alerting"]
+    end
+
+    subgraph BI["BI & Governance (Data + Product/Ops Review Only)"]
+        DASH["SO1-SO7 Dashboards (RBAC, PII Masking, RUL-017 Tag)"]
+    end
+
+    AUTH & TASK & LED & WDR & REF & SDK -- "Emits D08/SP1 Events" --> GATE
+    OP_REPLAY -. "Separate Authorized Financial Replay" .-> LED
+    GATE -- "All Receipts (Audit Preservation)" --> RAW
+    GATE -- "Invalid Schema/Date (Parallel Route)" --> DLQ
+    GATE -- "Early reward_reversed (Parallel Route)" --> HOLD
+    RAW -- "Valid Receipts" --> DEDUP
+    DEDUP --> STG
+    DLQ & HOLD -. "Analytics-Only Replay (Never Operational Financial Replay)" .-> DEDUP
+    STG --> GOLD
+    STG --> REC
+    GOLD --> DASH
+    REC -- "Alerts & Evidence (No BI Adjudication)" --> OPS

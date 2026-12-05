@@ -9,18 +9,18 @@
 8,Earning and reward analytics,Reward lifecycle and third-party dependencies,05; SE2,05,Day 7,Complete,2026-11-16,D05 reward analytics SE2 event requirements and C4 partner governance completed; QA verified
 9,Wallet and withdrawal analytics,Wallet transaction model,06; SF1,06,Days 7–8,Complete,2026-11-16,D06 unified wallet transaction ledger schema (D1) and polymorphic mapping completed; QA verified
 10,Wallet and withdrawal analytics,Withdrawal lifecycle and KPI requirements,06; SF1,06,Day 9,Complete,2026-11-16,D06 Section 11 KPI framework and SF1 withdrawal lifecycle completed; remediated with OQ-10; QA verified
-11,Referral and engagement analytics,Referral lifecycle and engagement measures,07; SG1,07,Days 3–4,Not started,,Registration must not equal conversion by assumption
-12,Event tracking,Event catalogue construction,08,08,04–07,Not started,,Cover at least 25 meaningful events
-13,Event tracking,Event properties status and KPI dependencies,08,08,Day 12,Not started,,Proposed events must not be described as implemented
-14,Event tracking,Apply and document event naming standard,08; SH1,08,Day 13,Not started,,Use one consistent convention and explain it
-15,Data dictionary,Define meaningful entity fields,09,09,08,Not started,,Target 75+ meaningful fields without padding
-16,Data dictionary,Validate definitions sources and status labels,09,09,Day 15,Not started,,Every field needs a definition and analytical use
-17,Logical data model,Define entities and primary keys,10; SI1,10,09,Not started,,Start with required entities
-18,Logical data model,Document foreign keys relationships and ER diagram,10; SJ1; SK1,10,Day 17,Not started,,Diagram must be engineer-readable
-19,KPI catalogue,Define 30+ reproducible KPIs,11,11,08–10,Not started,,No fictional targets or company results
+11,Referral and engagement analytics,Referral lifecycle and engagement measures,07; SG1,07,Days 3–4,Complete,,D07 specification and SG1 referral lifecycle completed; registration must not equal conversion by assumption
+12,Event tracking,Event catalogue construction,08,08,04–07,Complete,,44 Proposed events documented in event_tracking_plan.xlsx
+13,Event tracking,Event properties status and KPI dependencies,08,08,Day 12,Complete,,Proposed events remain explicitly labeled Proposed (not implemented)
+14,Event tracking,Apply and document event naming standard,08; SH1,08,Day 13,Complete,,SH1 object_action snake_case naming standard documented
+15,Data dictionary,Define meaningful entity fields,09,09,08,Complete,,166 field rows across 13 entities in data_dictionary.xlsx
+16,Data dictionary,Validate definitions sources and status labels,09,09,Day 15,Complete,,Definitions sources and sensitivity labels validated
+17,Logical data model,Define entities and primary keys,10; SI1,10,09,Complete / Approved,,12 entities with SI1 primary keys in logical_data_model.md
+18,Logical data model,Document foreign keys relationships and ER diagram,10; SJ1; SK1,10,Day 17,Complete / Approved,,SJ1/SK1 relationships and ER diagrams (er_diagram.png) approved
+19,KPI catalogue,Define 30+ reproducible KPIs,11,11,08–10,Complete / Approved,,30 KPIs in D11_KPI_Catalogue_v1.0_APPROVED.xlsx; 28/30 To Be Verified / Blocked
 20,Simulated data,Profile supplied datasets and test relationships,12; SL1; SL2,12,09–11 and data,Complete / Approved,2026-11-30,"Complete / Approved (30 November 2026); six D12 artifacts generated and independently verified (6/6 artifacts and SHA-256 hashes verified); correct profiled dataset total: 103,651 data rows; all source workbooks and D01–D11 protected files remained unchanged"
 21,Data quality,Audit Messy Data and document findings,13; SM1,13,12 and data,Complete / Approved,2026-11-30,"D13 Data Quality Audit completed; five artifacts verified; independent review passed 11/11 checks; Rule Placement Matrix normalized to the five canonical placement tiers."
 22,Dashboard blueprint,Specify seven dashboards and wireframes,14; SO1–SO7,14,11–13,Complete / Approved,2026-11-30,"D14 Dashboard Blueprint completed; three artifacts verified (Specification, Widget Matrix, Manifest); independent review passed 9/9 checks; Section 16 Item 3 micro-clarified and manifest synchronized."
-23,Developer handoff,Specify critical event payloads and tests,15; SP1,15,08,Not started,,Engineering acceptance tests must be testable
-24,Operating model,Pipeline governance controls and readiness assessment,16; 17; 18; SN1; SR1; ST1,16; 17; 18,10–13 and registers,Partially blocked: data,,Readiness evidence requires dataset findings
-25,Final consolidation,Backlog assumptions executive summary and final QA,19; 20; 01; 21,19; 20; 01; 21,02–20,Not started,,Executive Summary prepared after evidence findings risks and priorities
+23,Developer handoff,Specify critical event payloads and tests,15; SP1,15,08,Complete / Approved,2026-12-01,D15 and SP1 (23 critical payloads + 17 QA checks) formally approved and closed
+24,Operating model,Pipeline governance controls and readiness assessment,16; 17; 18; SN1; SR1; ST1,16; 17; 18,10–13 and registers,Complete (Pending Stakeholder Verification),2026-12-05,D16 closed; D17-D18 drafted and audited (Design 4.31/5.0 vs Prod 0.44/5.0; pending stakeholder verification)
+25,Final consolidation,Backlog assumptions executive summary and final QA,19; 20; 01; 21,19; 20; 01; 21,02–20,Complete (Pending Evaluation),2026-12-05,D19 (59 assumptions) D20 (BL-001-BL-020) D01 (3p PDF) and D21 (9p PDF) completed and audited; unresolved assumptions and stakeholder approvals remain pending

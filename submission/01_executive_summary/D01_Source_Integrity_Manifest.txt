@@ -1,0 +1,18 @@
+VELOOP REWARDS ANALYTICS — D01 SOURCE INTEGRITY MANIFEST
+Generated: 2026-12-05T10:56:33+05:30
+Scope: submission/01_executive_summary/ (D01 Standalone Executive Summary)
+
+1. DELIVERABLE FILES (VERIFIED ON DISK)
+--------------------------------------------------------------------------------
+Relative Path | Size (Bytes) | SHA-256
+submission/01_executive_summary/D01_Executive_Summary.md | 9264 | 447041343F6F91B565846EABF390401BBF87DB16CF5815C2C38AE807479122A5
+submission/01_executive_summary/D01_Executive_Summary.pdf | 267728 | 96EFCE287C667DE80D2FE3F378B78B28A9EE0907B34DE1929CD08E9D64F1B221
+submission/01_executive_summary/D01_Source_Integrity_Manifest.txt | (Self-referential hash omitted) | (Not self-hashed)
+
+2. VERIFICATION SUMMARY
+--------------------------------------------------------------------------------
+- PDF Pages: 3 (target 2-4 pages)
+- Valid PDF Header: True
+- D21 Protection Verified: True
+- D02-D21, registers, trackers, docs, and source datasets: Untouched
+- SIMULATED DATA - SYNTHETIC Disclosure: Retained
