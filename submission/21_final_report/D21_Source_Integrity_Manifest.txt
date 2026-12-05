@@ -1,12 +1,12 @@
 VELOOP REWARDS ANALYTICS — D21 SOURCE INTEGRITY MANIFEST
-Generated: 2026-12-05T11:43:54+05:30
+Generated: 2026-12-05T11:53:09+05:30
 Scope: submission/21_final_report/ (D21 Final Consolidated Report)
 
 1. DELIVERABLE FILES (VERIFIED ON DISK)
 --------------------------------------------------------------------------------
 Relative Path | Size (Bytes) | SHA-256
-submission/21_final_report/D21_Final_Consolidated_Report.md | 33076 | C1353BB3485DB42E2D065D4785D36E3D983F0DCC9A972FFAD303DD4EF74FE091
-submission/21_final_report/D21_Final_Consolidated_Report.pdf | 1023044 | 30DE815CFE0A51D769EC0C539BBAF54B9F5BE1C66DDB8FB5AFFD060AABA63BE5
+submission/21_final_report/D21_Final_Consolidated_Report.md | 32853 | D42BC0CB62BAB583F9111EF9800C5FEBB82AB8F8E60FCCBD6D5DBC0E98E1CEDD
+submission/21_final_report/D21_Final_Consolidated_Report.pdf | 1023031 | E5C783801AB28ACB661B6F42DF1D27E9A349A5A8F25D91FB5F681DD7C2F144A2
 submission/21_final_report/D21_Source_Integrity_Manifest.txt | (Self-referential hash omitted) | (Not self-hashed)
 
 2. AUDIT & INTEGRITY SUMMARY

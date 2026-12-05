@@ -36,7 +36,7 @@ To avoid building dashboards on unverified telemetry or mixing financial ledger 
 
 ## 3. Prioritized Backlog Summary (`BL-001`–`BL-020`)
 
-The authoritative 11-column structured backlog is stored in [`D20_Prioritized_Backlog.csv`](file:///C:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/20_implementation_backlog/D20_Prioritized_Backlog.csv). Below is the phase-ordered summary:
+The authoritative 11-column structured backlog is stored in [`D20_Prioritized_Backlog.csv`](D20_Prioritized_Backlog.csv). Below is the phase-ordered summary:
 
 | ID | Priority | Phase | Action / Requirement | Linked IDs | Dependencies | Role (Evidence-Supported) | Current Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

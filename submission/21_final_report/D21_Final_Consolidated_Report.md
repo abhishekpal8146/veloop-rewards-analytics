@@ -145,7 +145,7 @@ The VELOOP Rewards Analytics internship has delivered a rigorous, auditable **an
 - **Data Dictionary (`D09`):** Documents **166 field rows** across **13 entities** with data types, nullability, sensitivity tiers, and validation rules.
 - **Logical Data Model (`D10`):** Defines **12 core Silver entities** (`SI1` PKs, `SJ1` FKs, `SK1` relationships) enforcing `LEFT JOIN` preservation (`RUL-011`) and `14` unresolved schema items (`U1`–`U14`) plus `D15-OQ-1`–`3` (`provider_id` sentinel, `reward_corrected` key, `acquisition_channel` vs. `acquisition_source`).
 
-![D10 Logical Data Model ER Diagram](file:///C:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/10_logical_data_model/er_diagram.png)
+![D10 Logical Data Model ER Diagram](../10_logical_data_model/er_diagram.png)
 *Figure 1: D10 Logical Data Model (`submission/10_logical_data_model/er_diagram.png`).*
 
 ---
@@ -189,7 +189,7 @@ The VELOOP Rewards Analytics internship has delivered a rigorous, auditable **an
   - `SQ1-10` Immutable Raw/Bronze audit store preceding `SQ1-11` downstream `event_id` deduplication (`RUL-004`).
   - Strict isolation between `SQ1-06` Operational Ledger Replay and `SQ1-12` Analytics-Only Replay, plus Currency/Unit Isolation in Gold (`SQ1-13`).
 
-![D16 Proposed Data Pipeline Architecture](file:///C:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/16_data_pipeline_proposal/d16_pipeline_architecture.png)
+![D16 Proposed Data Pipeline Architecture](../16_data_pipeline_proposal/d16_pipeline_architecture.png)
 *Figure 2: D16 Proposed Data Pipeline Architecture (`submission/16_data_pipeline_proposal/d16_pipeline_architecture.png`).*
 
 ---
@@ -274,7 +274,7 @@ The VELOOP Rewards Analytics internship has delivered a complete, traceable, and
 
 ## U. References and Deliverable Index
 
-*(Note: The external assignment PDF `DOC-20261107-WA0001.pdf` is not stored in the workspace; scope and requirements are traced via [`requirements_and_deliverable_register.md`](file:///C:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/docs/requirements_and_deliverable_register.md).)*
+*(Note: The external assignment PDF `DOC-20261107-WA0001.pdf` is not stored in the workspace; scope and requirements are traced via [`requirements_and_deliverable_register.md`](../../docs/requirements_and_deliverable_register.md).)*
 
 | ID | Deliverable Title | Canonical Folder Path | Verified Files on Disk | Status |
 | :--- | :--- | :--- | :--- | :--- |

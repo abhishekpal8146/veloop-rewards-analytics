@@ -2,7 +2,7 @@
 DELIVERABLE 19 (D19) - SOURCE INTEGRITY & PROTECTION MANIFEST
 ================================================================================
 Manifest Creation Timestamp: 2026-12-05T10:35:27.377879
-Scope: Local Workspace Only (C:\Users\Abhishek pal\OneDrive\Documents\VEloop Internship)
+Scope: Local Repository Root (VELoop Internship)
 Deliverable: D19 - Assumption & Verification Register
 
 1. D19 DELIVERABLE ARTIFACTS (LIVE HASHES COMPUTED FROM DISK)
@@ -79,5 +79,5 @@ submission/16_data_pipeline_proposal/d16_pipeline_architecture.png | 79614 bytes
 submission/16_data_pipeline_proposal/sq1_pipeline_component_register.csv | 12513 bytes | 31d90e02a616bc7e0e983125858981bf3b929199880b8319d87ba0dc64cbeb9a
 submission/17_privacy_governance/D17_Privacy_Governance_Proposal.md | 16884 bytes | 6f4a7e87435d5126bd79edba2970c1f54fda78cd34bbeaa6b588e42a54d317a9
 submission/18_analytics_readiness/D18_Analytics_Readiness_Assessment.md | 16107 bytes | 4e21803f8e7243c14e7ac6021f608c9a7763b5797ba394d9be297744e7016798
-submission/18_analytics_readiness/D18_Source_Integrity_Manifest.txt | 9686 bytes | 4b207760ce372971157d1cc462879499a1bdb2d0af0e2768799d96d83b898b18
+submission/18_analytics_readiness/D18_Source_Integrity_Manifest.txt | 9646 bytes | d1c771081c5ca776be7d958e4d2a1262584c1136c144eed3b17e49450394a28b
 submission/18_analytics_readiness/st1_evidence_based_scorecard.csv | 3145 bytes | 44d24d7b97a3d891c4737d0dca5d6f601c501c6774790dd87f49a52844ffc104

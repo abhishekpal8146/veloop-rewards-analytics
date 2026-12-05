@@ -2,7 +2,7 @@
 DELIVERABLE 18 (D18) - SOURCE INTEGRITY & PROTECTION MANIFEST
 ================================================================================
 Manifest Creation Timestamp: 2026-12-05T10:31:17.492873
-Scope: Local Workspace Only (C:\Users\Abhishek pal\OneDrive\Documents\VEloop Internship)
+Scope: Local Repository Root (VELoop Internship)
 Deliverable: D18 - Analytics Readiness Assessment (Scorecard + Evidence)
 
 1. D18 DELIVERABLE ARTIFACTS (LIVE HASHES COMPUTED FROM DISK)

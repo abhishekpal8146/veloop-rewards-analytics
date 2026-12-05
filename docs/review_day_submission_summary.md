@@ -13,7 +13,7 @@
 - **Public GitHub Remote Repository:** [`https://github.com/abhishekpal8146/veloop-rewards-analytics`](https://github.com/abhishekpal8146/veloop-rewards-analytics)
   - Current Remote Branch: `main`
   - Baseline Remote Commit: `fa77040` (Stage 1 & Stage 2 baseline deliverables: D02, D03, registers, docs).
-- **Local Working Copy:** `C:\Users\Abhishek pal\OneDrive\Documents\VEloop Internship`
+- **Local Working Copy:** `<repo-root>` (local repository root)
   - Contains complete, verified deliverables D01–D06, companion artifacts (SD1, SE1, SE2, SF1), and audit registers.
 - **Git Reconciliation Status:** Non-destructive Git recovery plan (Version 4) validated with SHA-256 integrity verification; ready for non-destructive working-copy reconciliation.
 
@@ -113,4 +113,4 @@ In accordance with non-negotiable integrity rules (Brief §30 & §34), the follo
    - Author Deliverable 07 (`submission\07_referral_engagement_analytics\referral_engagement_analytics_specification.md`) and supporting artifact SG1 (`sf1` analogue for referrals).
    - Distinguish `referral_created` $\rightarrow$ `user_registered` $\rightarrow$ `user_activated` $\rightarrow$ `referral_converted` (addressing GAP-006).
 2. **Execute Non-Destructive Git Reconciliation:**
-   - Reconcile local completed deliverables D01–D06 with GitHub remote branch `main` using the Version 4 safe procedure in the isolated non-OneDrive workspace (`C:\Users\Abhishek pal\projects\veloop-rewards-analytics`).
+   - Reconcile local completed deliverables D01–D06 with GitHub remote branch `main` using the Version 4 safe procedure in an isolated non-OneDrive workspace (`<non-onedrive-clone-dir>`).

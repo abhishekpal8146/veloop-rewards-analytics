@@ -3,7 +3,7 @@ DELIVERABLE 15 (D15) - SOURCE INTEGRITY & PROTECTION MANIFEST
 ================================================================================
 Operation Timestamp (Pre-Check):  2026-12-01T15:05:46.561137
 Operation Timestamp (Post-Check): 2026-12-01T15:08:55.860882
-Scope: Local Workspace Only (C:\Users\Abhishek pal\OneDrive\Documents\VEloop Internship)
+Scope: Local Repository Root (VELoop Internship)
 
 1. PROTECTED FILES INTEGRITY CHECK (D01-D14, Registers, Docs, Source Datasets)
 --------------------------------------------------------------------------------

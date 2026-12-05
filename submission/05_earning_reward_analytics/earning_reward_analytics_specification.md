@@ -193,7 +193,7 @@ Empirical analysis of the 3,571 unrewarded records in simulated sheet `05_Task_A
 - **`Incomplete action`:** 706 rows (404 Abandoned, 302 Failed) ➔ Maps to Category 1 (`task_failed`).
 - **`User exited`:** 701 rows (382 Abandoned, 319 Failed) ➔ Maps to Category 4 (`user_abandoned`).
 
-*Refer to [SE1 §3–§4](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/05_earning_reward_analytics/se1_failed_activity_classification.md#L180-L245) for the complete empirical cross-mapping matrix and production disambiguation decision tree.*
+*Refer to [SE1 §3–§4](se1_failed_activity_classification.md) for the complete empirical cross-mapping matrix and production disambiguation decision tree.*
 
 ---
 
@@ -222,7 +222,7 @@ To guarantee cross-deliverable consistency, all reward events connect directly t
 - `reward_reversed` posts an offsetting ledger entry with `transaction_type = 'reversal'`, balance direction `Debit (-)`, pointing `reversal_ref_id` to the original credit `transaction_id`.
 - `reward_corrected` posts an offsetting ledger entry with `transaction_type = 'system_correction'`, balance direction `Credit (+)` or `Debit (-)`, pointing `reversal_ref_id` to the prior transaction.
 
-*Refer to [SE2 §3](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/05_earning_reward_analytics/se2_reward_event_requirements.md#L75-L185) for full payload schemas and [D06 §4.4](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/06_wallet_withdrawal_analytics/wallet_withdrawal_analytics_specification.md#L138-L174) for the unified ledger schema.*
+*Refer to [SE2 §3](se2_reward_event_requirements.md) for full payload schemas and [D06 §4.4](../06_wallet_withdrawal_analytics/wallet_withdrawal_analytics_specification.md) for the unified ledger schema.*
 
 ---
 

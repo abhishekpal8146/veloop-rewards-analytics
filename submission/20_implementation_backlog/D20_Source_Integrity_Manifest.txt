@@ -5,7 +5,7 @@ Scope: submission/20_implementation_backlog/ (D20 Implementation Backlog + SU1 B
 1. DELIVERABLE FILES (VERIFIED ON DISK)
 --------------------------------------------------------------------------------
 Relative Path | Size (Bytes) | SHA-256
-submission/20_implementation_backlog/D20_Implementation_Backlog.md | 14061 | 92E34E99E9732AB960255235F431D28DBDF73D13E5A2D667C2618B33DAD2ADBE
+submission/20_implementation_backlog/D20_Implementation_Backlog.md | 13953 | 708E6BF7B93B3A523410CA9CD938386C7CAC95C85D3CC50D90536D64D9BF2E31
 submission/20_implementation_backlog/D20_Prioritized_Backlog.csv | 16434 | 9C11ED152FA274173D749BCFE331AB0FE08369434D80533E14A5ED0B75B23ABA
 submission/20_implementation_backlog/D20_Source_Integrity_Manifest.txt | (Self-referential hash omitted) | (Not self-hashed)
 

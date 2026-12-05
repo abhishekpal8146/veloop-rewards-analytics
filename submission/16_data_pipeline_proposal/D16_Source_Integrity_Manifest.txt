@@ -2,7 +2,7 @@
 DELIVERABLE 16 (D16) - SOURCE INTEGRITY & PROTECTION MANIFEST
 ================================================================================
 Manifest Creation Timestamp: 2026-12-05T10:21:58.129439
-Scope: Local Workspace Only (C:\Users\Abhishek pal\OneDrive\Documents\VEloop Internship)
+Scope: Local Repository Root (VELoop Internship)
 Deliverable: D16 - Data Pipeline Proposal (+ SQ1 Pipeline Component Register)
 
 1. D16 DELIVERABLE ARTIFACTS (LIVE HASHES COMPUTED FROM DISK)

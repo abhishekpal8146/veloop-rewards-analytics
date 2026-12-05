@@ -73,7 +73,7 @@ Detailed breakdown of every profiled dataset, including numerical statistics, ca
 |---|---|---|---|---|---|---|
 | 1 | `user_id` | String | 0 (0.0%) | 1,000 | VLUSR000001: 1 (0.1%); VLUSR000002: 1 (0.1%); VLUSR000003: 1 (0.1%); VLUSR000004: 1 (0.1%) | Clean |
 | 2 | `full_name` | String | 0 (0.0%) | 404 | Ananya Singh: 8 (0.8%); Yash Kumar: 8 (0.8%); Neha Reddy: 7 (0.7%); Shreya Roy: 7 (0.7%) | Clean |
-| 3 | `email` | String | 0 (0.0%) | 1,000 | sanjay.singh1@gmail.com: 1 (0.1%); diya.chatterjee2@gmail.com: 1 (0.1%); pooja.singh3@outlook.com: 1 (0.1%); nikhil.das4@outlook.com: 1 (0.1%) | Clean |
+| 3 | `email` | String | 0 (0.0%) | 1,000 | sanjay.singh1@example.com: 1 (0.1%); diya.chatterjee2@example.com: 1 (0.1%); pooja.singh3@example.com: 1 (0.1%); nikhil.das4@example.com: 1 (0.1%) | Clean (synthetic; domain normalized to example.com) |
 | 4 | `age` | Integer | 0 (0.0%) | 21 | Min: 18.0, Max: 38.0, Mean: 28.044, Med: 28.0, Std: 6.1056 | Clean |
 | 5 | `gender` | String | 0 (0.0%) | 3 | Male: 343 (34.3%); Female: 331 (33.1%); Prefer not to say: 326 (32.6%) | Clean |
 | 6 | `state` | String | 0 (0.0%) | 17 | Kerala: 129 (12.9%); Uttar Pradesh: 122 (12.2%); Bihar: 92 (9.2%); Odisha: 83 (8.3%) | Clean |
@@ -113,7 +113,7 @@ Detailed breakdown of every profiled dataset, including numerical statistics, ca
 |---|---|---|---|---|---|---|
 | 1 | `user_id` | String | 0 (0.0%) | 1,000 | VLUSR000095: 2 (0.2%); VLUSR000217: 2 (0.2%); VLUSR000272: 2 (0.2%); VLUSR000335: 2 (0.2%) | Clean |
 | 2 | `full_name` | String | 0 (0.0%) | 404 | Ananya Singh: 8 (0.79%); Yash Kumar: 8 (0.79%); Neha Reddy: 7 (0.69%); Shreya Roy: 7 (0.69%) | Clean |
-| 3 | `email` | String | 0 (0.0%) | 1,000 | neha.gupta95@proton.me: 2 (0.2%); rohit.singh217@proton.me: 2 (0.2%); ananya.verma272@gmail.com: 2 (0.2%); riya.bose335@gmail.com: 2 (0.2%) | Clean |
+| 3 | `email` | String | 0 (0.0%) | 1,000 | neha.gupta95@example.com: 2 (0.2%); rohit.singh217@example.com: 2 (0.2%); ananya.verma272@example.com: 2 (0.2%); riya.bose335@example.com: 2 (0.2%) | Clean (synthetic; domain normalized to example.com) |
 | 4 | `age` | Integer | 1 (0.1%) | 21 | Min: 18.0, Max: 38.0, Mean: 28.0457, Med: 28.0, Std: 6.097 | Injected audit null defect |
 | 5 | `gender` | String | 1 (0.1%) | 3 | Male: 345 (34.26%); Female: 332 (32.97%); Prefer not to say: 330 (32.77%) | Injected audit null defect |
 | 6 | `state` | String | 0 (0.0%) | 17 | Kerala: 129 (12.8%); Uttar Pradesh: 124 (12.3%); Bihar: 93 (9.23%); Odisha: 83 (8.23%) | Clean |
@@ -153,7 +153,7 @@ Detailed breakdown of every profiled dataset, including numerical statistics, ca
 |---|---|---|---|---|---|---|
 | 1 | `user_id` | String | 0 (0.0%) | 1,000 | VLUSR000001: 1 (0.1%); VLUSR000002: 1 (0.1%); VLUSR000003: 1 (0.1%); VLUSR000004: 1 (0.1%) | Clean |
 | 2 | `full_name` | String | 0 (0.0%) | 606 | Aditya Patel: 5 (0.5%); Nisha Sinha: 5 (0.5%); Rohan Thakur: 4 (0.4%); Tanya Chatterjee: 4 (0.4%) | Clean |
-| 3 | `email` | String | 0 (0.0%) | 1,000 | aditya.patel1@proton.me: 1 (0.1%); ananya.sinha2@proton.me: 1 (0.1%); sakshi.verma3@proton.me: 1 (0.1%); sakshi.pandey4@gmail.com: 1 (0.1%) | Clean |
+| 3 | `email` | String | 0 (0.0%) | 1,000 | aditya.patel1@example.com: 1 (0.1%); ananya.sinha2@example.com: 1 (0.1%); sakshi.verma3@example.com: 1 (0.1%); sakshi.pandey4@example.com: 1 (0.1%) | Clean (synthetic; domain normalized to example.com) |
 | 4 | `age` | Integer | 0 (0.0%) | 22 | Min: 18.0, Max: 39.0, Mean: 28.52, Med: 28.0, Std: 6.3529 | Clean |
 | 5 | `gender` | String | 0 (0.0%) | 3 | Male: 343 (34.3%); Female: 336 (33.6%); Prefer not to say: 321 (32.1%) | Clean |
 | 6 | `state` | String | 0 (0.0%) | 18 | Karnataka: 119 (11.9%); West Bengal: 118 (11.8%); Kerala: 92 (9.2%); Haryana: 86 (8.6%) | Clean |
@@ -317,7 +317,7 @@ Detailed breakdown of every profiled dataset, including numerical statistics, ca
 
 ## 5. Cross-Dataset Relational & Integrity Profiling
 
-*(Full join diagnostics and cohort analyses are documented in [`D12_Cross_Dataset_Profiling.md`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/12_simulated_data_profiling/D12_Cross_Dataset_Profiling.md))*. Key cross-dataset findings:
+*(Full join diagnostics and cohort analyses are documented in [`D12_Cross_Dataset_Profiling.md`](D12_Cross_Dataset_Profiling.md))*. Key cross-dataset findings:
 
 ### 5.1 User Population & Active Cohorts
 - **Parent Dimension:** Exactly 1,000 users exist in `01_Users_1000` (`VLUSR000001`–`VLUSR001000`).
@@ -340,7 +340,7 @@ Detailed breakdown of every profiled dataset, including numerical statistics, ca
 
 ## 6. Missing Dataset Groups Analysis
 
-*(Cataloged in [`D12_Missing_Data_Gap_Register.csv`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/12_simulated_data_profiling/D12_Missing_Data_Gap_Register.csv))*. Four expected dataset groups are **Not Supplied** in the source simulated workbooks:
+*(Cataloged in [`D12_Missing_Data_Gap_Register.csv`](D12_Missing_Data_Gap_Register.csv))*. Four expected dataset groups are **Not Supplied** in the source simulated workbooks:
 
 | Target Dataset Group | Target Records | Actual Status | Root Source & Blocked Scope | Analytical Impact & Feasibility Blockers |
 |---|:---:|---|---|---|

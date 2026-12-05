@@ -6,8 +6,9 @@
 **Report Date:** 2026-11-30  
 **Audit Standard:** Comprehensive Multi-Dimensional Quality Audit & Forensics  
 **Data Classification:** **STRICTLY SIMULATED DATA** (Synthetic telemetry; never live VELOOP production logs)  
-**Governing Inputs:** [`D12_Data_Quality_Findings.csv`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/12_simulated_data_profiling/D12_Data_Quality_Findings.csv), [`D12_Dataset_Profile_Summary.csv`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/12_simulated_data_profiling/D12_Dataset_Profile_Summary.csv), [`D12_Cross_Dataset_Profiling.md`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/12_simulated_data_profiling/D12_Cross_Dataset_Profiling.md), [`D12_Simulated_Data_Profiling_Report.md`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/12_simulated_data_profiling/D12_Simulated_Data_Profiling_Report.md)  
-**Companion Artifacts:** [`D13_Data_Quality_Findings_Register.csv` (SM1)](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/13_data_quality_audit/D13_Data_Quality_Findings_Register.csv), [`D13_Data_Quality_Rule_Placement_Matrix.csv` (SN1)](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/13_data_quality_audit/D13_Data_Quality_Rule_Placement_Matrix.csv), [`D13_Messy_Data_Reconciliation_Matrix.csv`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/13_data_quality_audit/D13_Messy_Data_Reconciliation_Matrix.csv)  
+**Governing Inputs:** [`D12_Data_Quality_Findings.csv`](../12_simulated_data_profiling/D12_Data_Quality_Findings.csv), [`D12_Dataset_Profile_Summary.csv`](../12_simulated_data_profiling/D12_Dataset_Profile_Summary.csv), [`D12_Cross_Dataset_Profiling.md`](../12_simulated_data_profiling/D12_Cross_Dataset_Profiling.md), [`D12_Simulated_Data_Profiling_Report.md`](../12_simulated_data_profiling/D12_Simulated_Data_Profiling_Report.md)
+
+**Companion Artifacts:** [`D13_Data_Quality_Findings_Register.csv` (SM1)](D13_Data_Quality_Findings_Register.csv), [`D13_Data_Quality_Rule_Placement_Matrix.csv` (SN1)](D13_Data_Quality_Rule_Placement_Matrix.csv), [`D13_Messy_Data_Reconciliation_Matrix.csv`](D13_Messy_Data_Reconciliation_Matrix.csv)
 
 ---
 
@@ -40,9 +41,9 @@ The simulated VELOOP ecosystem demonstrates **exceptional relational integrity**
 
 ## 2. Injected Audit Defects: Forensic Messy Data Reconciliation
 
-To support **Deliverable 13 (Audit Messy Data)**, a cell-by-cell forensic comparison was executed between [`Users_Messy_Audit`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/source%20datasets/VELoop_Rewards_Data_01.xlsx) (1,008 rows) and [`Users_1000_Clean`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/source%20datasets/VELoop_Rewards_Data_01.xlsx) (1,000 rows).
+To support **Deliverable 13 (Audit Messy Data)**, a cell-by-cell forensic comparison was executed between `Users_Messy_Audit` (1,008 rows) and `Users_1000_Clean` (1,000 rows) from local source workbook `VELoop_Rewards_Data_01.xlsx` (stored locally under `source datasets/`, gitignored and excluded from the public GitHub repository).
 
-All 20 identified discrepancies are cataloged in [`D13_Messy_Data_Reconciliation_Matrix.csv`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/13_data_quality_audit/D13_Messy_Data_Reconciliation_Matrix.csv).
+All 20 identified discrepancies are cataloged in [`D13_Messy_Data_Reconciliation_Matrix.csv`](D13_Messy_Data_Reconciliation_Matrix.csv).
 
 ### 2.1 The 8 Injected Duplicate User Records (DQF-001)
 The messy sheet contains exactly 1,008 rows, representing 1,000 distinct users plus 8 appended records at the bottom of the table (Excel rows 1001 to 1008):
@@ -91,19 +92,19 @@ In `VELOOP_Simulated_User_Behavior_1000.xlsx`, sheet `10_Event_Data_Quality_Audi
 
 ## 3. Investigation of Referral Code Birthday Collisions (DQF-005)
 
-In [`01_Users_1000`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/source%20datasets/VELOOP_Simulated_User_Behavior_1000.xlsx), field-level profiling surfaced that `referral_code` contains **998 distinct values across 1,000 rows**.
+In `01_Users_1000` (local source workbook `VELOOP_Simulated_User_Behavior_1000.xlsx`, excluded from the public GitHub repository via `.gitignore`), field-level profiling surfaced that `referral_code` contains **998 distinct values across 1,000 rows**.
 
 A forensic investigation was conducted to determine whether this represents duplicate user accounts or a synthetic generation flaw:
 
 ```
 Referral Code Collision Analysis:
 [Code: VL644238]
-  ├── User 1: VLUSR000031 | neha.mishra31@outlook.com    | macOS   | Kochi
-  └── User 2: VLUSR000209 | tanya.pandey209@outlook.com   | Android | Thiruvananthapuram
+  ├── User 1: VLUSR000031 | neha.mishra31@example.com    | macOS   | Kochi
+  └── User 2: VLUSR000209 | tanya.pandey209@example.com   | Android | Thiruvananthapuram
 
 [Code: VL901676]
-  ├── User 1: VLUSR000067 | ananya.mishra67@outlook.com  | iOS     | Mysuru
-  └── User 2: VLUSR000501 | tanya.patel501@gmail.com     | Android | Bengaluru
+  ├── User 1: VLUSR000067 | ananya.mishra67@example.com  | iOS     | Mysuru
+  └── User 2: VLUSR000501 | tanya.patel501@example.com       | Android | Bengaluru
 ```
 
 ### 3.1 Audit Verdict: Synthetic Collision, NOT Duplicate Users
@@ -152,8 +153,8 @@ A core objective of this audit is to rigorously distinguish legitimate domain-dr
 A comparative analysis of the two source workbooks surfaced significant data consistency disconnects:
 
 ### 5.1 Referral Population Divergence (DQF-007)
-- In [`01_Users_1000`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/source%20datasets/VELOOP_Simulated_User_Behavior_1000.xlsx): Exactly **154 users** have `referral_source_detail = 'Friend/Family'` (15.4%).
-- In [`Users_1000_Clean`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/source%20datasets/VELoop_Rewards_Data_01.xlsx): Exactly **119 users** have `referral_source_detail = 'Friend/Family'` (11.9%).
+- In `01_Users_1000` (local `VELOOP_Simulated_User_Behavior_1000.xlsx`, gitignored under `source datasets/`): Exactly **154 users** have `referral_source_detail = 'Friend/Family'` (15.4%).
+- In `Users_1000_Clean` (local `VELoop_Rewards_Data_01.xlsx`, gitignored under `source datasets/`): Exactly **119 users** have `referral_source_detail = 'Friend/Family'` (11.9%).
 - **Variance:** 35 users (a 29.4% relative discrepancy between workbooks).
 - **Analytical Impact (DQF-007):** If analysts join behavioral telemetry from workbook 2 with demographic attributes from workbook 1, cohort sizing for referral channel conversion will fail reconciliation checks. A centralized dbt staging model must establish `Users_1000_Clean` as the Single Source of Truth (SSOT).
 
@@ -202,7 +203,7 @@ Workbooks contain isolated referral codes but zero directional links connecting 
 
 ## 7. Data Quality Rule Placement Architecture (Artifact SN1)
 
-To ensure operational readiness, all 17 findings are mapped to a multi-tiered validation architecture in [`D13_Data_Quality_Rule_Placement_Matrix.csv`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/13_data_quality_audit/D13_Data_Quality_Rule_Placement_Matrix.csv):
+To ensure operational readiness, all 17 findings are mapped to a multi-tiered validation architecture in [`D13_Data_Quality_Rule_Placement_Matrix.csv`](D13_Data_Quality_Rule_Placement_Matrix.csv):
 
 ```
                                   DATA INGESTION & PIPELINE TIERS
@@ -256,4 +257,4 @@ All remediations are strictly **Proposed** engineering specifications; none have
 
 1. **Evidence Grounding:** All metrics, row counts, and defect classifications were computed directly from source datasets and verified against Deliverable 12 baselines.
 2. **Protection Boundary Verification:** Zero modifications were made to locked deliverables D01–D11, Deliverable 12, source datasets, or project registers.
-3. **Artifact Integrity:** All companion matrices ([`D13_Data_Quality_Findings_Register.csv`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/13_data_quality_audit/D13_Data_Quality_Findings_Register.csv), [`D13_Data_Quality_Rule_Placement_Matrix.csv`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/13_data_quality_audit/D13_Data_Quality_Rule_Placement_Matrix.csv), and [`D13_Messy_Data_Reconciliation_Matrix.csv`](file:///c:/Users/Abhishek%20pal/OneDrive/Documents/VEloop%20Internship/submission/13_data_quality_audit/D13_Messy_Data_Reconciliation_Matrix.csv)) are synchronized with this master report.
+3. **Artifact Integrity:** All companion matrices ([`D13_Data_Quality_Findings_Register.csv`](D13_Data_Quality_Findings_Register.csv), [`D13_Data_Quality_Rule_Placement_Matrix.csv`](D13_Data_Quality_Rule_Placement_Matrix.csv), and [`D13_Messy_Data_Reconciliation_Matrix.csv`](D13_Messy_Data_Reconciliation_Matrix.csv)) are synchronized with this master report.
