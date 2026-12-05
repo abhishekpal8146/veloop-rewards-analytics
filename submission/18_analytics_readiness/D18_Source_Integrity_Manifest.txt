@@ -7,7 +7,7 @@ Deliverable: D18 - Analytics Readiness Assessment (Scorecard + Evidence)
 
 1. D18 DELIVERABLE ARTIFACTS (LIVE HASHES COMPUTED FROM DISK)
 --------------------------------------------------------------------------------
-File: submission/18_analytics_readiness/D18_Analytics_Readiness_Assessment.md | Size: 16026 bytes | SHA-256: 94285d7f59f6cf45a3c01ff52976a8f8fbe2b79f0f6396d1beebfb441d0a09fb
+File: submission/18_analytics_readiness/D18_Analytics_Readiness_Assessment.md | Size: 16107 bytes | SHA-256: 4e21803f8e7243c14e7ac6021f608c9a7763b5797ba394d9be297744e7016798
 File: submission/18_analytics_readiness/st1_evidence_based_scorecard.csv | Size: 3145 bytes | SHA-256: 44d24d7b97a3d891c4737d0dca5d6f601c501c6774790dd87f49a52844ffc104
 File: submission/18_analytics_readiness/D18_Source_Integrity_Manifest.txt | Size: (self-referential) | SHA-256: (self-referential - excluded from internal SHA-256)
 

@@ -7,7 +7,7 @@ Deliverable: D19 - Assumption & Verification Register
 
 1. D19 DELIVERABLE ARTIFACTS (LIVE HASHES COMPUTED FROM DISK)
 --------------------------------------------------------------------------------
-File: submission/19_assumption_register/D19_Assumption_Verification_Summary.md | Size: 4277 bytes | SHA-256: cdd0c071b9e8339045b88e70fc8625d4dc4b05e6f1b71f5d0138b37ab166e012
+File: submission/19_assumption_register/D19_Assumption_Verification_Summary.md | Size: 4376 bytes | SHA-256: 39ef23355ebbeec79aa15c47ecefd6e2abf930648640bb120b3ed8d39b47aaf6
 File: submission/19_assumption_register/D19_Assumption_and_Verification_Register.csv | Size: 33932 bytes | SHA-256: 81b34fdd58ce67c6ad87d923556bf86469ffb3eb9be1d02c8b3858527eab81b6
 File: submission/19_assumption_register/D19_Source_Integrity_Manifest.txt | Size: (self-referential) | SHA-256: (self-referential - excluded from internal SHA-256)
 
@@ -78,6 +78,6 @@ submission/16_data_pipeline_proposal/d16_pipeline_architecture.mmd | 2017 bytes 
 submission/16_data_pipeline_proposal/d16_pipeline_architecture.png | 79614 bytes | 8db9531eece16df25832af4392e67601d35bf667c754705297df3af0bfe86945
 submission/16_data_pipeline_proposal/sq1_pipeline_component_register.csv | 12513 bytes | 31d90e02a616bc7e0e983125858981bf3b929199880b8319d87ba0dc64cbeb9a
 submission/17_privacy_governance/D17_Privacy_Governance_Proposal.md | 16884 bytes | 6f4a7e87435d5126bd79edba2970c1f54fda78cd34bbeaa6b588e42a54d317a9
-submission/18_analytics_readiness/D18_Analytics_Readiness_Assessment.md | 16026 bytes | 94285d7f59f6cf45a3c01ff52976a8f8fbe2b79f0f6396d1beebfb441d0a09fb
-submission/18_analytics_readiness/D18_Source_Integrity_Manifest.txt | 9686 bytes | 759a32338160b47e3ecaef4f5e4c6cbae4a9039af24ccb53906144a8cc7eded8
+submission/18_analytics_readiness/D18_Analytics_Readiness_Assessment.md | 16107 bytes | 4e21803f8e7243c14e7ac6021f608c9a7763b5797ba394d9be297744e7016798
+submission/18_analytics_readiness/D18_Source_Integrity_Manifest.txt | 9686 bytes | 4b207760ce372971157d1cc462879499a1bdb2d0af0e2768799d96d83b898b18
 submission/18_analytics_readiness/st1_evidence_based_scorecard.csv | 3145 bytes | 44d24d7b97a3d891c4737d0dca5d6f601c501c6774790dd87f49a52844ffc104

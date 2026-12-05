@@ -6,7 +6,7 @@
 - Register version: Final Consolidated Register (2026-12-05)
 - Created: 2026-11-10
 - Last Updated: 2026-12-05
-- Status: Finalized — Deliverables D01–D21 completed and published in canonical folders (D02–D16 approved/closed where recorded; D01 and D17–D21 pending evaluation and/or stakeholder verification)
+- Status: Finalized — Deliverables D01–D21 Complete in canonical folders (D02–D15 approved; D16 Complete / Closed; D01 and D17–D21 Complete; external evaluation and company-side verification remain separate)
 - Source: Assignment brief supplied by the user on 2026-11-10
 
 ## Evidence policy
@@ -45,11 +45,11 @@ The brief header states 22–24 days, while its explicit working schedule runs t
 | 14 | Dashboard Blueprint | Wireframes and specifications (`submission\14_dashboard_blueprint\`) | 11–13 | Day 22 | Complete / Approved (2026-11-30) — D14 passed independent audit (9/9 PASS); three artifacts verified (Specification, Widget Matrix, Manifest); formally approved and closed. |
 | 15 | Developer Analytics Handoff | Engineering specification | 08 and event payload requirements | Day 23 | Complete / Approved (`submission\15_developer_handoff\`, 23 critical payloads + 17 QA checks; closed 2026-12-01) |
 | 16 | Data Pipeline Proposal | Architecture diagram and documentation | 10, 13, controls, governance | Day 24 | Complete / Closed (`submission\16_data_pipeline_proposal\`, 18 SQ1 components + PNG architecture) |
-| 17 | Privacy & Governance Proposal | Document | Source register and access requirements | Day 24 | Complete (Drafted & Audited; Pending Stakeholder Verification — `submission\17_privacy_governance\`) |
-| 18 | Analytics Readiness Assessment | Scorecard and evidence | 12, 13, gap assessment, KPI feasibility | Day 24 | Complete (Drafted & Audited; Design 4.31/5.0 vs Prod 0.44/5.0 — `submission\18_analytics_readiness\`) |
-| 19 | Assumption & Verification Register | Spreadsheet | Ongoing assumption capture | Days 1–25 | Complete (Drafted & Audited; 59 preserved records pending verification — `submission\19_assumption_register\`) |
-| 20 | Implementation Backlog | Prioritized backlog | 17–19 and evidence-based gaps | Day 25 | Complete (Drafted & Audited; BL-001–BL-020 + SU1 — `submission\20_implementation_backlog\`) |
-| 21 | Final Consolidated Report | Professional document | 01–20 with cross-references | Day 25 | Complete (Pending Evaluation & Stakeholder Verification — `submission\21_final_report\`) |
+| 17 | Privacy & Governance Proposal | Document | Source register and access requirements | Day 24 | Complete (`submission\17_privacy_governance\`; proposed controls remain Proposed / To Be Verified) |
+| 18 | Analytics Readiness Assessment | Scorecard and evidence | 12, 13, gap assessment, KPI feasibility | Day 24 | Complete (`submission\18_analytics_readiness\`; Design 4.31/5.0 vs Prod 0.44/5.0) |
+| 19 | Assumption & Verification Register | Spreadsheet | Ongoing assumption capture | Days 1–25 | Complete (`submission\19_assumption_register\`; 59 preserved records remain To Be Verified / Blocked) |
+| 20 | Implementation Backlog | Prioritized backlog | 17–19 and evidence-based gaps | Day 25 | Complete (`submission\20_implementation_backlog\`; BL-001–BL-020 remain Proposed / Blocked / To Be Verified / Not Yet Implemented) |
+| 21 | Final Consolidated Report | Professional document | 01–20 with cross-references | Day 25 | Complete (`submission\21_final_report\`; external internship evaluation separate) |
 
 ## Supporting artifacts
 
@@ -125,7 +125,8 @@ Product features, events, fields, entities, KPIs, controls, dashboards, pipeline
 
 - **Deliverables D01–D21:** Completed and published in their canonical folders (`submission/01_executive_summary/` through `submission/21_final_report/`).
 - **Approval & Verification Distinctions:**
-  - `D02`–`D09`: Complete (approved/verified at domain review).
-  - `D10`–`D16`: Complete / Formally Approved / Closed as recorded in deliverable manifests and `registers/progress_tracker.csv`.
-  - `D01` and `D17`–`D21`: Completed and audited, pending internship evaluation and/or stakeholder verification.
+  - `D01`–`D09`: Complete (domain specifications and Executive Summary).
+  - `D10`–`D15`: Complete / Approved.
+  - `D16`: Complete / Closed.
+  - `D17`–`D21`: Complete (Audited; individual governance controls remain `Proposed` / `To Be Verified`, `59` `D19` assumptions remain `To Be Verified` / `Blocked`, `D20` backlog items `BL-001`–`BL-020` remain `Proposed` / `Blocked` / `To Be Verified` / `Not Yet Implemented`, and external internship evaluation is separate from deliverable completion).
 - **Production Boundary:** Documentation and specification completion (`D18` Design Readiness `4.31 / 5.0`) does **NOT** mean production implementation, deployment, or validation (`D18` Production Implementation Readiness `0.44 / 5.0`). `59` assumption and open-question items in `D19` remain `To Be Verified` / `Blocked`, and `D20` (`BL-001`–`BL-020`) remains `Proposed` / `Blocked` / `To Be Verified` / `Not Yet Implemented`.

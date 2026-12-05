@@ -51,11 +51,12 @@ workbooks**; no production VELOOP data is available to the project.
 | Simulated data profiling & DQ audit (Days 20–21) | D12, D13 | ✅ Complete / Approved (2026-11-30) |
 | Dashboard blueprint (Day 22) | D14 | ✅ Complete / Approved (2026-11-30) |
 | Developer handoff (Day 23) | D15 (+ SP1) | ✅ Complete / Approved (2026-12-01) |
-| Governance & readiness (Day 24) | D16–D18 (+ SQ1, SR1, ST1) | ✅ Complete (D16 Closed; D17–D18 Drafted & Audited — Pending Stakeholder Verification) |
-| Final consolidation (Day 25) | D01, D19–D21 (+ SS1, SU1) | ✅ Complete (Drafted & Audited — Pending Evaluation & Stakeholder Verification) |
+| Governance & readiness (Day 24) | D16–D18 (+ SQ1, SR1, ST1) | ✅ Complete (D16 Complete / Closed; D17–D18 Complete) |
+| Final consolidation (Day 25) | D01, D19–D21 (+ SS1, SU1) | ✅ Complete (D01, D19–D21 Complete) |
 
-**Review & readiness status:**
-- **Deliverables D01 through D21** are completed in their canonical folders (`submission/01_executive_summary/` through `submission/21_final_report/`). `D02`–`D16` are formally approved/closed; `D01` and `D17`–`D21` are completed and audited, pending internship evaluation and stakeholder verification.
+**Deliverable completion vs. operational status:**
+- **Deliverable Status:** **Complete** across all **21 deliverables (`D01`–`D21`)** in their canonical folders (`submission/01_executive_summary/` through `submission/21_final_report/`), with `D02`–`D15` formally approved and `D16` `Complete / Closed`. External internship evaluation is separate from deliverable completion.
+- **Individual Item Statuses (Preserved):** `D17` governance controls remain `Proposed` / `To Be Verified`; `D19` retains all `59` assumptions/open questions as `To Be Verified` / `Blocked`; `D20` retains `BL-001`–`BL-020` as `Proposed`, `Blocked`, `To Be Verified`, or `Not Yet Implemented`.
 - **D18 Verified Readiness Scores (`ST1`):**
   - **Design / Specification Readiness:** **4.31 / 5.0** (Design-Ready Blueprint)
   - **Production Implementation Readiness:** **0.44 / 5.0** (**NOT Production-Ready** — zero verified production emitters, pipelines, or ledgers; production readiness is not confirmed)

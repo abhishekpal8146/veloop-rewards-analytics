@@ -11,7 +11,7 @@
 | **Supporting Artifact** | `SR1` — Access Matrix (integrated in `§5` below); `SS1` — Metric/Event Change Log *(referenced in `§12`)* |
 | **Scheduled Window** | Day 24 (`registers/progress_tracker.csv`) |
 | **Date** | 2026-12-05 |
-| **Status** | Draft — Awaiting Independent Review (**All governance controls are `Proposed`; `ASM-008` applies**) |
+| **Deliverable Status** | **Complete** (Audited; all proposed governance controls remain `Proposed` / `To Be Verified` and `ASM-008` applies) |
 | **Primary Dependencies** | `D09` (Data Dictionary Sensitivity), `D13` (`RUL-002`, `RUL-017`), `D14` (`§19` RBAC & PII Masking), `D15` + `SP1` (Payload PII Rules), `D16` (Data Pipeline Proposal) |
 
 ### 1.2 Purpose
