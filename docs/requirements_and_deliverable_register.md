@@ -84,7 +84,7 @@ The brief header states 22–24 days, while its explicit working schedule runs t
 | SP1 | Critical-Event Payload Specifications | 15 |
 | SQ1 | Pipeline Component Register | 16 |
 | SR1 | Access Matrix | 17 |
-| SS1 | Metric/Event Change Log | 17, 21 |
+| SS1 | Metric/Event Change Log (`submission\17_privacy_governance\ss1_metric_event_change_log.csv` — Proposed Governance Template) | 17, 21 |
 | ST1 | Evidence-Based Scorecard | 18 |
 | SU1 | Backlog Dependencies | 20 |
 
@@ -125,8 +125,8 @@ Product features, events, fields, entities, KPIs, controls, dashboards, pipeline
 
 - **Deliverables D01–D21:** Completed and published in their canonical folders (`submission/01_executive_summary/` through `submission/21_final_report/`).
 - **Approval & Verification Distinctions:**
-  - `D01`–`D09`: Complete (domain specifications and Executive Summary).
-  - `D10`–`D15`: Complete / Approved.
+  - `D01`–`D09`: Complete (internally completed deliverables; `D05`–`D07` `.md` headers retain historical `Draft / In Review` authoring labels).
+  - `D10`–`D15`: Complete / Internally Approved (recorded in bundles/manifests; `D14`–`D15` `.md` headers retain historical draft/review labels).
   - `D16`: Complete / Closed.
-  - `D17`–`D21`: Complete (Audited; individual governance controls remain `Proposed` / `To Be Verified`, `59` `D19` assumptions remain `To Be Verified` / `Blocked`, `D20` backlog items `BL-001`–`BL-020` remain `Proposed` / `Blocked` / `To Be Verified` / `Not Yet Implemented`, and external internship evaluation is separate from deliverable completion).
+  - `D17`–`D21`: Complete (Audited; individual governance controls and `SS1` template remain `Proposed` / `To Be Verified`, `59` `D19` assumptions remain `To Be Verified` / `Blocked`, `D20` backlog items `BL-001`–`BL-020` remain `Proposed` / `Blocked` / `To Be Verified` / `Not Yet Implemented`, and VELOOP company approval / external internship evaluation are separate from deliverable completion).
 - **Production Boundary:** Documentation and specification completion (`D18` Design Readiness `4.31 / 5.0`) does **NOT** mean production implementation, deployment, or validation (`D18` Production Implementation Readiness `0.44 / 5.0`). `59` assumption and open-question items in `D19` remain `To Be Verified` / `Blocked`, and `D20` (`BL-001`–`BL-020`) remains `Proposed` / `Blocked` / `To Be Verified` / `Not Yet Implemented`.

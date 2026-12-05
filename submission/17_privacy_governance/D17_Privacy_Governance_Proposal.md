@@ -8,7 +8,7 @@
 |---|---|
 | **Deliverable ID** | D17 (Deliverable 17) |
 | **Deliverable Title** | Privacy & Governance Proposal |
-| **Supporting Artifact** | `SR1` — Access Matrix (integrated in `§5` below); `SS1` — Metric/Event Change Log *(referenced in `§12`)* |
+| **Supporting Artifact** | `SR1` — Access Matrix (integrated in `§5` below); `SS1` — Metric/Event Change Log ([`ss1_metric_event_change_log.csv`](ss1_metric_event_change_log.csv), referenced in `§12`) |
 | **Scheduled Window** | Day 24 (`registers/progress_tracker.csv`) |
 | **Date** | 2026-12-05 |
 | **Deliverable Status** | **Complete** (Audited; all proposed governance controls remain `Proposed` / `To Be Verified` and `ASM-008` applies) |
@@ -152,7 +152,7 @@ Aligned with `D14 §19.1` (4-tier BI RBAC) and `D16 §10` (Operational vs. Analy
 
 1. **PII / Secret Leak Detection:** Automated staging schema/regex checks (`D15 §15` `QA-10`) scan event payloads, `error_details`, and DLQ records for accidental emails, phone numbers, or auth tokens. Any leak triggers an immediate **P0/P1** Engineering alert and pipeline quarantine (`To Be Verified`).
 2. **Unauthorized Access / Policy Breach:** Suspected unauthorized access to `Confidential`/`Restricted` data or `SIMULATED DATA` misrepresentation must be escalated immediately to Engineering, Security, and Product Leads (`To Be Verified`).
-3. **Schema & Metric Change Governance (`SS1`):** Any new `Restricted` field, enum change, or KPI modification must be logged in the `SS1` Metric/Event Change Log (`docs/requirements_and_deliverable_register.md` L86) before production rollout.
+3. **Schema & Metric Change Governance (`SS1`):** Any new `Restricted` field, enum change, or KPI modification must be logged in the `SS1` Metric/Event Change Log ([`ss1_metric_event_change_log.csv`](ss1_metric_event_change_log.csv), `docs/requirements_and_deliverable_register.md`) before production rollout.
 
 ---
 

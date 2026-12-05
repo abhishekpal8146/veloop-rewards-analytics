@@ -1,12 +1,12 @@
 VELOOP REWARDS ANALYTICS — D21 SOURCE INTEGRITY MANIFEST
-Generated: 2026-12-05T11:53:09+05:30
+Generated: 2026-12-05T12:11:48+05:30
 Scope: submission/21_final_report/ (D21 Final Consolidated Report)
 
 1. DELIVERABLE FILES (VERIFIED ON DISK)
 --------------------------------------------------------------------------------
 Relative Path | Size (Bytes) | SHA-256
-submission/21_final_report/D21_Final_Consolidated_Report.md | 32853 | D42BC0CB62BAB583F9111EF9800C5FEBB82AB8F8E60FCCBD6D5DBC0E98E1CEDD
-submission/21_final_report/D21_Final_Consolidated_Report.pdf | 1023031 | E5C783801AB28ACB661B6F42DF1D27E9A349A5A8F25D91FB5F681DD7C2F144A2
+submission/21_final_report/D21_Final_Consolidated_Report.md | 32887 | 753DFD25BEC0EEC02A2B3A73BE7694828B4DC1699BA1C76C4445E77002938377
+submission/21_final_report/D21_Final_Consolidated_Report.pdf | 1022130 | AC17AA0767A2C978EF15D91B40AAF9C61FFDCE89FD9F1F5FB6FB608969E5E2AD
 submission/21_final_report/D21_Source_Integrity_Manifest.txt | (Self-referential hash omitted) | (Not self-hashed)
 
 2. AUDIT & INTEGRITY SUMMARY
@@ -20,4 +20,4 @@ submission/21_final_report/D21_Source_Integrity_Manifest.txt | (Self-referential
 --------------------------------------------------------------------------------
 - All profiled behavioral and audit datasets are SIMULATED DATA - SYNTHETIC.
 - Production readiness is NOT confirmed (D18 Design 4.31 / 5.0 vs Production 0.44 / 5.0).
-- Project is NOT marked formally approved; pending internship evaluation & stakeholder verification.
+- Deliverable is Complete; external evaluation & company verification remain separate.

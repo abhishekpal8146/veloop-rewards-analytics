@@ -58,7 +58,7 @@ Across `D02` through `D20`, the project produced comprehensive specifications, r
 - **103,651** behavioral rows across `9` profiled sheets plus `Users_1000_Clean` (`1,000` rows) and `Users_Messy_Audit` (`1,008` rows) audited in `D12`, yielding **17** data quality findings (`DQF-001`–`DQF-017`) and **17** placement rules (`RUL-001`–`RUL-017`) in `D13`.
 - **7** stakeholder dashboards (`SO1`–`SO7`, `80` widgets) in `D14`, **23** critical event payload specs and `17` QA checks in `D15`, and an **18**-component data pipeline architecture (`SQ1`) in `D16`.
 - **59** preserved assumption/open-question records consolidated in `D19`, and **20** dependency-ordered backlog items (`BL-001`–`BL-020`) in `D20`.
-- *(Note: `submission/01_executive_summary/` remains empty as a standalone folder; this Section A serves as the consolidated Executive Summary.)*
+- *(Note: Standalone `D01` Executive Summary is also complete in `submission/01_executive_summary/`; this Section A provides the consolidated Executive Summary within D21.)*
 
 ### A.4 Key Findings
 1. **Severe Production Instrumentation Gap (`ASM-008`):** Zero verified production event emitters, databases, or cloud/warehouse infrastructure details are available from public sources or supplied artifacts.
@@ -88,7 +88,7 @@ The VELOOP Rewards Analytics internship has delivered a rigorous, auditable **an
 
 ## B. Project Scope and Methodology
 
-- **Assignment Objectives & Schedule:** Guided by `docs/requirements_and_deliverable_register.md` (the workspace's authoritative requirements register; the original external PDF `DOC-20261107-WA0001.pdf` is not stored in the workspace and is recorded as an external reference). The working schedule spans **25 days** across 21 deliverables (`D01`–`D21`) and supporting artifacts (`SA`–`SU1`).
+- **Assignment Objectives & Schedule:** Guided by `docs/requirements_and_deliverable_register.md` (the workspace's authoritative requirements register; the Original Data Analyst Internship Assignment Brief PDF is not stored in the repository). The working schedule spans **25 days** across 21 deliverables (`D01`–`D21`) and supporting artifacts (`SA`–`SU1`).
 - **Work Packages:** Structured across Work Packages A–R covering Product Audit, User/Earning/Wallet/Referral Analytics, Event Tracking, Data Dictionary, Logical Data Model, KPI Catalogue, Simulated Profiling, Data Quality Audit, Dashboard Blueprint, Developer Handoff, Data Pipeline, Privacy & Governance, Change Management (WP Q), Gap/Readiness Assessment (WP R), Assumption Register, and Implementation Backlog.
 - **Evidence-Based Policy:** Every claim carries an explicit epistemic label (`Confirmed`, `Supplied data`, `Proposed`, `To Be Verified`, `Blocked`, `Not Yet Implemented`). Unverified public boilerplate (e.g., PCI-DSS/SOC 2 or card tokenization statements in `SRC-007` FAQ blocks, `ASM-004`) is explicitly excluded.
 - **Synthetic-Data Methodology:** `VELoop_Rewards_Data_01.xlsx` and `VELOOP_Simulated_User_Behavior_1000.xlsx` are used strictly to validate schema logic, profiling procedures, anomaly detection (`DQF-001`–`017`), and proxy KPI formulas—never as real company metrics (`RUL-017`).
@@ -274,7 +274,7 @@ The VELOOP Rewards Analytics internship has delivered a complete, traceable, and
 
 ## U. References and Deliverable Index
 
-*(Note: The external assignment PDF `DOC-20261107-WA0001.pdf` is not stored in the workspace; scope and requirements are traced via [`requirements_and_deliverable_register.md`](../../docs/requirements_and_deliverable_register.md).)*
+*(Note: The Original Data Analyst Internship Assignment Brief PDF is not stored in the repository; scope and requirements are traced via [`requirements_and_deliverable_register.md`](../../docs/requirements_and_deliverable_register.md).)*
 
 | ID | Deliverable Title | Canonical Folder Path | Verified Files on Disk | Status |
 | :--- | :--- | :--- | :--- | :--- |
@@ -294,7 +294,7 @@ The VELOOP Rewards Analytics internship has delivered a complete, traceable, and
 | `D14` | Dashboard Blueprint | `submission/14_dashboard_blueprint/` | `D14_Dashboard_Blueprint_Specification.md`, `D14_Dashboard_Inventory_and_Widget_Matrix.csv`, `D14_Source_Integrity_Manifest.txt` | `Complete / Approved` |
 | `D15` | Developer Analytics Handoff | `submission/15_developer_handoff/` | `D15_Developer_Analytics_Handoff.md`, `sp1_critical_event_payloads.md`, `D15_Source_Integrity_Manifest.txt` | `Complete / Approved` |
 | `D16` | Data Pipeline Proposal | `submission/16_data_pipeline_proposal/` | `D16_Data_Pipeline_Proposal.md`, `sq1_pipeline_component_register.csv`, `d16_pipeline_architecture.mmd`, `d16_pipeline_architecture.png`, `D16_Source_Integrity_Manifest.txt` | `Complete / Closed` |
-| `D17` | Privacy & Governance Proposal | `submission/17_privacy_governance/` | `D17_Privacy_Governance_Proposal.md` | `Complete` |
+| `D17` | Privacy & Governance Proposal | `submission/17_privacy_governance/` | `D17_Privacy_Governance_Proposal.md`, `ss1_metric_event_change_log.csv` | `Complete` |
 | `D18` | Analytics Readiness Assessment | `submission/18_analytics_readiness/` | `D18_Analytics_Readiness_Assessment.md`, `st1_evidence_based_scorecard.csv`, `D18_Source_Integrity_Manifest.txt` | `Complete` |
 | `D19` | Assumption & Verification Register | `submission/19_assumption_register/` | `D19_Assumption_and_Verification_Register.csv`, `D19_Assumption_Verification_Summary.md`, `D19_Source_Integrity_Manifest.txt` | `Complete` |
 | `D20` | Implementation Backlog | `submission/20_implementation_backlog/` | `D20_Implementation_Backlog.md`, `D20_Prioritized_Backlog.csv`, `D20_Source_Integrity_Manifest.txt` | `Complete` |

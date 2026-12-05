@@ -15,7 +15,7 @@
 | **Document Version** | Version 1.0 (Final Execution Draft) |
 | **Creation Date** | 2026-11-30 |
 | **Author** | VELOOP Rewards Analytics Intern |
-| **Review & Governance Status** | **Completed / Awaiting Independent Review** |
+| **Review & Governance Status** | **Complete / Internally Approved & Closed (2026-11-30; 9/9 Independent Audit Pass per `registers/progress_tracker.csv`; historical authoring status: Completed / Awaiting Independent Review; VELOOP company-side production approval pending)** |
 | **Target Output Directory** | `submission\14_dashboard_blueprint\` |
 | **Primary Dependencies** | D11 (KPI Catalogue), D12 (Simulated Data Profiling), D13 (Data Quality Audit) |
 | **Associated Artifacts** | `D14_Dashboard_Inventory_and_Widget_Matrix.csv`, `D14_Source_Integrity_Manifest.txt` |
@@ -626,29 +626,37 @@ The approved D11 KPI Catalogue establishes exactly 30 performance indicators. Th
 To ensure zero phantom join losses and prevent incorrect record duplication, all presentation-layer reporting marts enforce explicit relational join contracts:
 
 #### 15.1 Core Dimensional Relationships
-1. **Users to Sessions (`users` $ightarrow$ `sessions`):**
+1. **Users to Sessions (`users` $
+ightarrow$ `sessions`):**
    - **Join Path:** `users.user_id = sessions.user_id` (Cardinality: $1:N$, $N \ge 0$).
    - **Join Type:** `LEFT OUTER JOIN` mandatory.
    - **Critical Condition:** Exactly 16 registered users have zero logged sessions ($N=0$). An `INNER JOIN` incorrectly drops these 16 users and inflates active percentages.
-2. **Sessions to Feature Events (`sessions` $ightarrow$ `feature_events`):**
+2. **Sessions to Feature Events (`sessions` $
+ightarrow$ `feature_events`):**
    - **Join Path:** `sessions.session_id = feature_events.session_id` (Cardinality: $1:N$, $N \ge 1$).
    - **Verification:** Audited zero-orphan foreign key match across all 35,704 clean feature events.
-3. **Sessions to Task Activity (`sessions` $ightarrow$ `task_activity`):**
+3. **Sessions to Task Activity (`sessions` $
+ightarrow$ `task_activity`):**
    - **Join Path:** `sessions.session_id = task_activity.session_id` (Cardinality: $1:N$, $N \ge 0$).
    - **Verification:** Audited zero-orphan match across all 9,846 task activities.
-4. **Users to Milestones (`users` $ightarrow$ `milestones`):**
+4. **Users to Milestones (`users` $
+ightarrow$ `milestones`):**
    - **Join Path:** `users.user_id = milestones.user_id` (Cardinality: $1:N$).
    - **Session Key Exception (`RUL-011`):** In `06_Milestones`, 40 records have `session_id IS NULL`. These 40 achievements represent initial account registration milestones awarded to the 16 zero-session users. Joins on `session_id` must use `LEFT JOIN` or join strictly on `user_id`.
 
 #### 15.2 Proposed Production Schemas (D06, D07, D10)
-1. **User Accounts to Wallet Ledger (`users` $ightarrow$ `wallet_ledger`):**
+1. **User Accounts to Wallet Ledger (`users` $
+ightarrow$ `wallet_ledger`):**
    - `users.user_id = wallet_ledger.user_id` (Cardinality: $1:N$).
    - Every movement requires immutable `transaction_id` and unit isolation (`VE` vs `INR`).
-2. **Users to Withdrawal Requests (`users` $ightarrow$ `withdrawal_requests`):**
+2. **Users to Withdrawal Requests (`users` $
+ightarrow$ `withdrawal_requests`):**
    - `users.user_id = withdrawal_requests.user_id` (Cardinality: $1:N$).
    - Lifecycle tracking links `withdrawal_requests.withdrawal_id = withdrawal_lifecycle_events.withdrawal_id`.
-3. **Referral Attribution Graph (`users` $ightarrow$ `referral_attribution_graph`):**
-   - Directed acyclic edge: `referring_user_id` (parent) $ightarrow$ `referred_user_id` (child).
+3. **Referral Attribution Graph (`users` $
+ightarrow$ `referral_attribution_graph`):**
+   - Directed acyclic edge: `referring_user_id` (parent) $
+ightarrow$ `referred_user_id` (child).
    - Foreign key constraint prevents self-referral cycles (`parent_id != child_id`).
 
 ---

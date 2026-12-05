@@ -42,21 +42,23 @@ workbooks**; no production VELOOP data is available to the project.
 | Work package | Deliverables | Status |
 |---|---|---|
 | Intake & evidence controls (Days 1–2) | Registers, classifications | ✅ Complete (2026-11-09/10) |
-| Product audit (Days 3–4) | D02, D03 | ✅ Complete / Approved (2026-11-10/11) |
-| User analytics (Days 5–6) | D04 (+ SD1) | ✅ Complete / Approved (2026-11-13) |
-| Earning & reward analytics (Days 7–8) | D05 (+ SE1, SE2) | ✅ Complete / Approved (2026-11-16) |
-| Wallet & withdrawal analytics (Days 9–10) | D06 (+ SF1) | ✅ Complete / Approved (2026-11-16) |
-| Referral & engagement (Day 11) | D07 (+ SG1) | ✅ Complete / Approved (2026-11-17) |
-| Event tracking / dictionary / model / KPIs (Days 12–19) | D08, D09, D10, D11 | ✅ Complete / Approved (2026-11-20) |
-| Simulated data profiling & DQ audit (Days 20–21) | D12, D13 | ✅ Complete / Approved (2026-11-30) |
-| Dashboard blueprint (Day 22) | D14 | ✅ Complete / Approved (2026-11-30) |
-| Developer handoff (Day 23) | D15 (+ SP1) | ✅ Complete / Approved (2026-12-01) |
+| Product audit (Days 3–4) | D02, D03 | ✅ Complete (2026-11-10/11) |
+| User analytics (Days 5–6) | D04 (+ SD1) | ✅ Complete (2026-11-13) |
+| Earning & reward analytics (Days 7–8) | D05 (+ SE1, SE2) | ✅ Complete (2026-11-16; `.md` header retains historical `DRAFT v0.1 — in review` label) |
+| Wallet & withdrawal analytics (Days 9–10) | D06 (+ SF1) | ✅ Complete (2026-11-16; `.md` header retains historical `DRAFT v0.2 — in review` label) |
+| Referral & engagement (Day 11) | D07 (+ SG1) | ✅ Complete (2026-11-17; `.md` header retains historical `Draft — awaiting review` label) |
+| Event tracking / dictionary / model / KPIs (Days 12–19) | D08, D09, D10, D11 | ✅ Complete (`D08`–`D09` Complete; `D10`–`D11` internally approved in bundle/workbook) |
+| Simulated data profiling & DQ audit (Days 20–21) | D12, D13 | ✅ Complete / Internally Approved (2026-11-30; verified manifests) |
+| Dashboard blueprint (Day 22) | D14 | ✅ Complete / Internally Approved (2026-11-30 manifest; `.md` header retains `Final Execution Draft`) |
+| Developer handoff (Day 23) | D15 (+ SP1) | ✅ Complete / Internally Approved (2026-12-01 manifest; `.md` header retains `Draft — Awaiting Independent Review`) |
 | Governance & readiness (Day 24) | D16–D18 (+ SQ1, SR1, ST1) | ✅ Complete (D16 Complete / Closed; D17–D18 Complete) |
 | Final consolidation (Day 25) | D01, D19–D21 (+ SS1, SU1) | ✅ Complete (D01, D19–D21 Complete) |
 
-**Deliverable completion vs. operational status:**
-- **Deliverable Status:** **Complete** across all **21 deliverables (`D01`–`D21`)** in their canonical folders (`submission/01_executive_summary/` through `submission/21_final_report/`), with `D02`–`D15` formally approved and `D16` `Complete / Closed`. External internship evaluation is separate from deliverable completion.
-- **Individual Item Statuses (Preserved):** `D17` governance controls remain `Proposed` / `To Be Verified`; `D19` retains all `59` assumptions/open questions as `To Be Verified` / `Blocked`; `D20` retains `BL-001`–`BL-020` as `Proposed`, `Blocked`, `To Be Verified`, or `Not Yet Implemented`.
+**Deliverable completion vs. review, company approval & operational status:**
+- **Deliverable Completion:** **Complete** across all **21 deliverables (`D01`–`D21`)** in their canonical folders (`submission/01_executive_summary/` through `submission/21_final_report/`).
+- **Internal Review vs. Historical Headers:** `D10`–`D15` carry internal review/approval records in their bundles/manifests and `D16` is `Complete / Closed`; individual Markdown headers in `D05`–`D07`, `D14`, and `D15` retain their historical authoring `Draft / In Review` labels.
+- **Company / Stakeholder Approval:** **Not Confirmed / Pending** — no VELOOP company sign-off or production validation exists. External internship evaluation is separate from deliverable completion.
+- **Individual Item Statuses (Preserved):** `D17` governance controls and `SS1` template remain `Proposed` / `To Be Verified`; `D19` retains all `59` assumptions/open questions as `To Be Verified` / `Blocked`; `D20` retains `BL-001`–`BL-020` as `Proposed`, `Blocked`, `To Be Verified`, or `Not Yet Implemented`.
 - **D18 Verified Readiness Scores (`ST1`):**
   - **Design / Specification Readiness:** **4.31 / 5.0** (Design-Ready Blueprint)
   - **Production Implementation Readiness:** **0.44 / 5.0** (**NOT Production-Ready** — zero verified production emitters, pipelines, or ledgers; production readiness is not confirmed)
@@ -82,7 +84,7 @@ transaction records. Accordingly, **no withdrawal KPI defined in D06 is currentl
 | SG1 | Referral Lifecycle (supports D07) | [`submission/07_referral_engagement_analytics/sg1_referral_lifecycle.md`](submission/07_referral_engagement_analytics/sg1_referral_lifecycle.md) |
 | D08 | Event Tracking Plan (44 events across 9 sheets) | [`submission/08_event_tracking_plan/event_tracking_plan.xlsx`](submission/08_event_tracking_plan/event_tracking_plan.xlsx) |
 | SH1 | Event Naming Standard (supports D08) | [`submission/08_event_tracking_plan/sh1_event_naming_standard.md`](submission/08_event_tracking_plan/sh1_event_naming_standard.md) |
-| D09 | Data Dictionary (92 documented attributes) | [`submission/09_data_dictionary/data_dictionary.xlsx`](submission/09_data_dictionary/data_dictionary.xlsx) |
+| D09 | Data Dictionary (166 field definitions across 13 entities: 76 Confirmed, 90 Proposed) | [`submission/09_data_dictionary/data_dictionary.xlsx`](submission/09_data_dictionary/data_dictionary.xlsx) |
 | D10 | Logical Data Model Specification | [`submission/10_logical_data_model/logical_data_model.md`](submission/10_logical_data_model/logical_data_model.md) |
 | — | ER Diagrams & Review Bundle (supports D10) | [`er_diagram.png`](submission/10_logical_data_model/er_diagram.png) · [`er_diagram.mmd`](submission/10_logical_data_model/er_diagram.mmd) · [`er_diagram_transactions.png`](submission/10_logical_data_model/er_diagram_transactions.png) · [`er_diagram_transactions.mmd`](submission/10_logical_data_model/er_diagram_transactions.mmd) · [`D10_review_bundle_v2.2_APPROVED.zip`](submission/10_logical_data_model/D10_review_bundle_v2.2_APPROVED.zip) |
 | D11 | KPI Catalogue (30 reproducible metrics) | [`submission/11_kpi_catalogue/D11_KPI_Catalogue_v1.0_APPROVED.xlsx`](submission/11_kpi_catalogue/D11_KPI_Catalogue_v1.0_APPROVED.xlsx) |
@@ -91,7 +93,7 @@ transaction records. Accordingly, **no withdrawal KPI defined in D06 is currentl
 | D14 | Dashboard Blueprint Specification & Wireframes | [`submission/14_dashboard_blueprint/D14_Dashboard_Blueprint_Specification.md`](submission/14_dashboard_blueprint/D14_Dashboard_Blueprint_Specification.md) · [`D14_Dashboard_Inventory_and_Widget_Matrix.csv`](submission/14_dashboard_blueprint/D14_Dashboard_Inventory_and_Widget_Matrix.csv) · [`D14_Source_Integrity_Manifest.txt`](submission/14_dashboard_blueprint/D14_Source_Integrity_Manifest.txt) |
 | D15 | Developer Analytics Handoff (+ SP1 Critical Payloads) | [`D15_Developer_Analytics_Handoff.md`](submission/15_developer_handoff/D15_Developer_Analytics_Handoff.md) · [`sp1_critical_event_payloads.md`](submission/15_developer_handoff/sp1_critical_event_payloads.md) · [`D15_Source_Integrity_Manifest.txt`](submission/15_developer_handoff/D15_Source_Integrity_Manifest.txt) |
 | D16 | Data Pipeline Proposal (+ SQ1 Component Register & Architecture) | [`D16_Data_Pipeline_Proposal.md`](submission/16_data_pipeline_proposal/D16_Data_Pipeline_Proposal.md) · [`sq1_pipeline_component_register.csv`](submission/16_data_pipeline_proposal/sq1_pipeline_component_register.csv) · [`d16_pipeline_architecture.png`](submission/16_data_pipeline_proposal/d16_pipeline_architecture.png) · [`d16_pipeline_architecture.mmd`](submission/16_data_pipeline_proposal/d16_pipeline_architecture.mmd) · [`D16_Source_Integrity_Manifest.txt`](submission/16_data_pipeline_proposal/D16_Source_Integrity_Manifest.txt) |
-| D17 | Privacy & Governance Proposal (`SR1` Access Matrix integrated in §5; `SS1` Metric/Event Change Log referenced in §12) | [`D17_Privacy_Governance_Proposal.md`](submission/17_privacy_governance/D17_Privacy_Governance_Proposal.md) |
+| D17 | Privacy & Governance Proposal (`SR1` Access Matrix integrated in §5; `SS1` Change Log template) | [`D17_Privacy_Governance_Proposal.md`](submission/17_privacy_governance/D17_Privacy_Governance_Proposal.md) · [`ss1_metric_event_change_log.csv`](submission/17_privacy_governance/ss1_metric_event_change_log.csv) |
 | D18 | Analytics Readiness Assessment (+ ST1 Evidence-Based Scorecard) | [`D18_Analytics_Readiness_Assessment.md`](submission/18_analytics_readiness/D18_Analytics_Readiness_Assessment.md) · [`st1_evidence_based_scorecard.csv`](submission/18_analytics_readiness/st1_evidence_based_scorecard.csv) · [`D18_Source_Integrity_Manifest.txt`](submission/18_analytics_readiness/D18_Source_Integrity_Manifest.txt) |
 | D19 | Assumption & Verification Register (59 preserved records) | [`D19_Assumption_and_Verification_Register.csv`](submission/19_assumption_register/D19_Assumption_and_Verification_Register.csv) · [`D19_Assumption_Verification_Summary.md`](submission/19_assumption_register/D19_Assumption_Verification_Summary.md) · [`D19_Source_Integrity_Manifest.txt`](submission/19_assumption_register/D19_Source_Integrity_Manifest.txt) |
 | D20 | Implementation Backlog (+ SU1 Backlog Dependencies) | [`D20_Implementation_Backlog.md`](submission/20_implementation_backlog/D20_Implementation_Backlog.md) · [`D20_Prioritized_Backlog.csv`](submission/20_implementation_backlog/D20_Prioritized_Backlog.csv) · [`D20_Source_Integrity_Manifest.txt`](submission/20_implementation_backlog/D20_Source_Integrity_Manifest.txt) |
@@ -201,7 +203,7 @@ Reviewers can follow this chronological, dependency-driven reading sequence acro
    - Referrals & Engagement: [D07 Specification](submission/07_referral_engagement_analytics/referral_engagement_analytics_specification.md) with [SG1 Referral Lifecycle](submission/07_referral_engagement_analytics/sg1_referral_lifecycle.md).
 5. **Data Infrastructure & Data Models (Work Packages F–H):**
    - Event Tracking: [D08 Event Tracking Plan](submission/08_event_tracking_plan/event_tracking_plan.xlsx) (44 events) with [SH1 Event Naming Standard](submission/08_event_tracking_plan/sh1_event_naming_standard.md).
-   - Data Dictionary: [D09 Data Dictionary](submission/09_data_dictionary/data_dictionary.xlsx).
+   - Data Dictionary: [D09 Data Dictionary](submission/09_data_dictionary/data_dictionary.xlsx) (166 field definitions across 13 entities).
    - Logical Data Model: [D10 Logical Data Model](submission/10_logical_data_model/logical_data_model.md) with [Full ER Diagram](submission/10_logical_data_model/er_diagram.png) and [Financial Sub-model](submission/10_logical_data_model/er_diagram_transactions.png).
 6. **KPI Framework, Profiling & Visualization (`D11`–`D14`):**
    - KPI Catalogue: [D11 KPI Catalogue](submission/11_kpi_catalogue/D11_KPI_Catalogue_v1.0_APPROVED.xlsx) (30 reproducible metrics).

@@ -27,7 +27,7 @@ This internship project (`D01`–`D21`) was commissioned to deliver an end-to-en
 
 - **Evidence-Based Classification:** Every specification, metric, and architectural element is strictly labeled as `Confirmed (Public Documentation)`, `Supplied data (SIMULATED DATA - SYNTHETIC)`, `Proposed`, `To Be Verified`, `Blocked`, or `Not Yet Implemented`. Unverified public FAQ boilerplate (e.g., PCI-DSS/SOC 2 or card tokenization statements in `SRC-007`, `ASM-004`) is explicitly excluded.
 - **Synthetic-Data Methodology:** `VELoop_Rewards_Data_01.xlsx` and `VELOOP_Simulated_User_Behavior_1000.xlsx` (`103,651` profiled behavioral rows across `9` sheets plus `Users_1000_Clean` and `Users_Messy_Audit`) were used solely to validate schema logic, profiling procedures, messy-data anomaly detection (`DQF-001`–`017`), and proxy KPI formulas. They do **not** validate production instrumentation.
-- **External Assignment Reference:** The external PDF (`DOC-20261107-WA0001.pdf`) is not stored in the workspace; scope and deliverable requirements are traced via `docs/requirements_and_deliverable_register.md`.
+- **External Assignment Reference:** The Original Data Analyst Internship Assignment Brief PDF is not stored in the repository; scope and deliverable requirements are traced via `docs/requirements_and_deliverable_register.md`.
 
 ---
 
