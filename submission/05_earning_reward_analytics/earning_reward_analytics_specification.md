@@ -4,7 +4,7 @@
 
 **Deliverable:** D05 — Earning & Reward Analytics Specification  
 **Work Package:** C — Earning & Reward Analytics (Brief pages 8–9, Sections C1, C2, C3, C4)  
-**Status:** DRAFT v0.1 — in review  
+**Deliverable Status:** **Complete** *(v1.0; historical authoring status: DRAFT v0.1 — in review; open questions OQ-E1–E6 remain `To Be Verified`)*
 **Scheduled Window:** Days 7–8 (per `registers\progress_tracker.csv`)  
 **Companion Supporting Artifacts:**
 - `se1_failed_activity_classification.md` (SE1 — Failed-Activity Classification Taxonomy)

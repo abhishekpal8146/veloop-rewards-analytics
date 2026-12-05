@@ -4,7 +4,7 @@
 
 **Deliverable:** D06 — Wallet & Withdrawal Analytics Specification
 **Work Package:** D — Wallet & Withdrawal Analytics
-**Status:** DRAFT v0.2 — remediated draft, in review
+**Deliverable Status:** **Complete** *(v1.0; historical authoring status: DRAFT v0.2 — remediated draft, in review; OQ-1–10 remain `To Be Verified`)*
 **Scheduled window:** Days 9–10 (per `registers\progress_tracker.csv`)
 **Companion artifact:** `sf1_withdrawal_lifecycle.md` (SF1 — Withdrawal Lifecycle), same folder
 

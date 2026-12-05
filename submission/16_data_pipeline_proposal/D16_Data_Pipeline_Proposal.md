@@ -11,7 +11,7 @@
 | **Supporting Artifact** | `SQ1` — Pipeline Component Register *(scheduled separately)* |
 | **Scheduled Window** | Day 24 (`registers/progress_tracker.csv`) |
 | **Date** | 2026-12-01 |
-| **Status** | Draft — Awaiting Independent Review (**All pipeline designs are `Proposed`; `ASM-008` applies**) |
+| **Status** | **Complete / Closed** (historical authoring status: Draft — Awaiting Independent Review; **All pipeline designs are `Proposed`; `ASM-008` applies**) |
 | **Primary Dependencies** | `D10` (Logical Data Model), `D13` (Data Quality Audit), `D14` (Dashboard Blueprint), `D15` + `SP1` (Developer Analytics Handoff) |
 | **Upstream Domain Specs** | `D04`–`D09`, `D11` (KPI Catalogue), `D12` (Simulated Data Profiling) |
 

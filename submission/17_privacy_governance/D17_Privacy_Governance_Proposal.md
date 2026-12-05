@@ -77,7 +77,7 @@ Aligned with `D14 §19.1` (4-tier BI RBAC) and `D16 §10` (Operational vs. Analy
 
 ---
 
-## 6. Approved / Sanitized Analytical Data Access for the Intern (`Proposed`)
+## 6. Proposed Sanitized Analytical Data Access for the Intern
 
 1. **Primary Workspace Scope:** The Intern works exclusively on **`SIMULATED DATA - SYNTHETIC`** baselines (`VELOOP_Simulated_User_Behavior_1000.xlsx`, `VELoop_Rewards_Data_01.xlsx`) and **`Proposed` architectural/schema specifications** (`D02`–`D16`).
 2. **If Future Production Analytical Access Is Granted (`To Be Verified`):**

@@ -8,7 +8,7 @@
 | **Parent Deliverable** | D15 — Developer Analytics Handoff (`submission/15_developer_handoff/D15_Developer_Analytics_Handoff.md`) |
 | **Register Entry** | `docs/requirements_and_deliverable_register.md` (`SP1 \| Critical-Event Payload Specifications \| enables 15`) |
 | **Date** | 2026-12-01 |
-| **Status** | Draft — Awaiting Independent Review (**All 23 events & payloads are `Proposed`; `ASM-008` applies**) |
+| **Status** | **Complete / Internally Approved & Closed (2026-12-01)** (historical authoring status: Draft — Awaiting Independent Review; **All 23 events & payloads are `Proposed`; `ASM-008` applies**) |
 | **Authoritative Sources** | D08 (`event_tracking_plan.xlsx`, `sh1_event_naming_standard.md`), D09 (`data_dictionary.xlsx`), D04 (`SD1`), D05 (`SE1`, `SE2`), D06 (`SF1`), D07 (`SG1`), D13 (`RUL-001`–`RUL-016`) |
 
 > **Illustrative Payload Notice:** Every JSON example in this document is an **illustrative `Proposed` schema example** constructed from D08/D09/SE1/SE2/SF1/SG1 specifications. **None of these examples represent live VELOOP production payloads or real user data** (`ASM-008`, `RUL-017`). Unresolved ID formats (`OQ-SG1-5`), enums (`OQ-6`), and production behaviors remain **`To Be Verified`**.

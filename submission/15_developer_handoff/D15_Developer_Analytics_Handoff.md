@@ -9,7 +9,7 @@
 | **Supporting Artifact** | `SP1` — Critical-Event Payload Specifications (`submission/15_developer_handoff/sp1_critical_event_payloads.md`) |
 | **Scheduled Window** | Day 23 (`registers/progress_tracker.csv`) |
 | **Date** | 2026-12-01 |
-| **Status** | Draft — Awaiting Independent Review (`Proposed` engineering specification; `ASM-008` applies) |
+| **Status** | **Complete / Internally Approved & Closed (2026-12-01)** (historical authoring status: Draft — Awaiting Independent Review; `Proposed` engineering specification; `ASM-008` applies) |
 | **Primary Dependencies** | D08 (Event Tracking Plan + SH1), D09 (Data Dictionary), D10 (Logical Data Model), D11 (KPI Catalogue), D13 (Data Quality Audit), D14 (Dashboard Blueprint) |
 | **Upstream Domain Specs** | D04 (User Analytics + SD1), D05 (Earning & Rewards + SE1, SE2), D06 (Wallet & Withdrawals + SF1), D07 (Referrals & Engagement + SG1) |
 

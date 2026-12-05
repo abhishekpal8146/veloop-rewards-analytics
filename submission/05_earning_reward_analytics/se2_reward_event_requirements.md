@@ -5,7 +5,7 @@
 **Artifact ID:** SE2 — Reward-Event Requirements  
 **Parent Deliverable:** Deliverable 05 — Earning & Reward Analytics Specification (`earning_reward_analytics_specification.md`)  
 **Work Package:** C — Earning & Reward Analytics (Brief pages 8–9, Section C3)  
-**Status:** DRAFT v0.1 — in review  
+**Deliverable Status:** **Complete** *(v1.0; historical authoring status: DRAFT v0.1 — in review; event schemas remain `Proposed`)*
 **Enables:** Deliverable 05 (Earning & Reward Analytics), Deliverable 06 (Wallet & Withdrawal Analytics), Deliverable 08 (Event Tracking Plan), Deliverable 10 (Logical Data Model), Deliverable 11 (KPI Catalogue), Deliverable 15 (Developer Analytics Handoff)  
 **Scheduled Window:** Days 7–8 (per `registers\progress_tracker.csv`)  
 

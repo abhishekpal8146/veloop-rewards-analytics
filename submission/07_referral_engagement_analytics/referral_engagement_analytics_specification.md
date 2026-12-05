@@ -2,7 +2,7 @@
 
 **Document ID:** D07
 **Deliverable:** 07 — Referral & Engagement Analytics (Work Package E)
-**Version:** 0.3 (Draft — awaiting review)
+**Version / Status:** 1.0 — **Complete** *(historical authoring version: 0.3 Draft — awaiting review; OQ-R1–R5 remain `To Be Verified`)*
 **Date:** 2026-11-23
 **Analyst:** Abhishek Pal
 **Requirement source:** Assignment brief §11 (Work Package E — Referral & Engagement Analytics), §28 (Simulated Data Working Pack), §30/§34 (integrity rules)

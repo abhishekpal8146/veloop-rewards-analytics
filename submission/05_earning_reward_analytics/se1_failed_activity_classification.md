@@ -5,7 +5,7 @@
 **Artifact ID:** SE1 — Failed-Activity Classification  
 **Parent Deliverable:** Deliverable 05 — Earning & Reward Analytics Specification (`earning_reward_analytics_specification.md`)  
 **Work Package:** C — Earning & Reward Analytics (Brief pages 8–9, Section C2)  
-**Status:** DRAFT v0.1 — in review  
+**Deliverable Status:** **Complete** *(v1.0; historical authoring status: DRAFT v0.1 — in review; failure taxonomy remains `Proposed`)*
 **Enables:** Deliverable 05 (Earning & Reward Analytics), Deliverable 08 (Event Tracking Plan), Deliverable 13 (Data Quality Audit), Deliverable 18 (Analytics Readiness Assessment), Deliverable 20 (Implementation Backlog)  
 **Scheduled Window:** Days 7–8 (per `registers\progress_tracker.csv`)  
 

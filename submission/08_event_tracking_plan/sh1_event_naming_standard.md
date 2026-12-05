@@ -3,7 +3,7 @@
 **Artifact ID:** SH1
 **Register entry:** supporting-artifacts register — "SH1 | Event Naming Standard | enables 08" (`docs\requirements_and_deliverable_register.md` L67)
 **Parent deliverable:** D08 — Event Tracking Plan (`submission\08_event_tracking_plan\event_tracking_plan.xlsx`, Sheet 3 "Naming Standard (SH1)" — this document and that sheet agree exactly)
-**Version:** 0.1 (Draft — awaiting review)
+**Version / Status:** 1.0 — **Complete** *(historical authoring version: 0.1 Draft — awaiting review; all events remain `Proposed`)*
 **Date:** 2026-11-25
 **Analyst:** Abhishek Pal
 **Requirement source:** Assignment brief §12 Work Package F (PDF lines 439–446): "The intern must propose a consistent naming convention. For example: `object_action` or `domain_object_action`. Then apply the same convention consistently. The analyst must explain why the selected convention should be used."
@@ -80,7 +80,7 @@ Past tense names the event as an **occurrence that has happened** (an immutable 
 
 - The **convention itself** is a Proposed analytics standard (adopted by this artifact and D08; awaiting reviewer approval). It standardizes names of events that are themselves all **Proposed** — no event named here is confirmed to exist in production (ASM-008; register integrity constraint 4; tracker Day 13: "Proposed events must not be described as implemented").
 - Public website evidence (SRC-001…SRC-010) anchors *features*, never *event instrumentation* (ASM-001; D07 §8 SG1-5). Simulated workbook data evidences *column shapes*, never production events (D04 §3.10; D07 §6).
-- Status: **DRAFT v0.1 — in review** (mirrors SE1/SE2/SF1/SG1 draft status).
+- Status: **Complete** *(historical authoring status: DRAFT v0.1 — in review; mirrors SE1/SE2/SF1/SG1 completion, with all events remaining `Proposed`)*
 
 ## 9. Unresolved Naming Questions and Owners
 

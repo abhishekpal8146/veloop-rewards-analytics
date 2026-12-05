@@ -4,7 +4,7 @@
 **Register entry:** supporting-artifacts register — "SG1 | Referral Lifecycle | enables 07, 08"
 **Parent specification:** D07 — Referral & Engagement Analytics (`referral_engagement_analytics_specification.md`, same folder; SG1 content specified in D07 §8)
 **Target file:** `sg1_referral_lifecycle.md` (this document)
-**Version:** 0.1 (Draft — awaiting review)
+**Version / Status:** 1.0 — **Complete** *(historical authoring version: 0.1 Draft — awaiting review; OQ-SG1-1–5 remain `To Be Verified`)*
 **Date:** 2026-11-23
 **Analyst:** Abhishek Pal
 **Requirement source:** D07 §8 (components SG1-1…SG1-6); brief §11 (Work Package E), §28 (Simulated Data Working Pack), §30/§34 (integrity rules)

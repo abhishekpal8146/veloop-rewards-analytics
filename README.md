@@ -44,19 +44,19 @@ workbooks**; no production VELOOP data is available to the project.
 | Intake & evidence controls (Days 1–2) | Registers, classifications | ✅ Complete (2026-11-09/10) |
 | Product audit (Days 3–4) | D02, D03 | ✅ Complete (2026-11-10/11) |
 | User analytics (Days 5–6) | D04 (+ SD1) | ✅ Complete (2026-11-13) |
-| Earning & reward analytics (Days 7–8) | D05 (+ SE1, SE2) | ✅ Complete (2026-11-16; `.md` header retains historical `DRAFT v0.1 — in review` label) |
-| Wallet & withdrawal analytics (Days 9–10) | D06 (+ SF1) | ✅ Complete (2026-11-16; `.md` header retains historical `DRAFT v0.2 — in review` label) |
-| Referral & engagement (Day 11) | D07 (+ SG1) | ✅ Complete (2026-11-17; `.md` header retains historical `Draft — awaiting review` label) |
+| Earning & reward analytics (Days 7–8) | D05 (+ SE1, SE2) | ✅ Complete (2026-11-16) |
+| Wallet & withdrawal analytics (Days 9–10) | D06 (+ SF1) | ✅ Complete (2026-11-16) |
+| Referral & engagement (Day 11) | D07 (+ SG1) | ✅ Complete (2026-11-17) |
 | Event tracking / dictionary / model / KPIs (Days 12–19) | D08, D09, D10, D11 | ✅ Complete (`D08`–`D09` Complete; `D10`–`D11` internally approved in bundle/workbook) |
 | Simulated data profiling & DQ audit (Days 20–21) | D12, D13 | ✅ Complete / Internally Approved (2026-11-30; verified manifests) |
-| Dashboard blueprint (Day 22) | D14 | ✅ Complete / Internally Approved (2026-11-30 manifest; `.md` header retains `Final Execution Draft`) |
-| Developer handoff (Day 23) | D15 (+ SP1) | ✅ Complete / Internally Approved (2026-12-01 manifest; `.md` header retains `Draft — Awaiting Independent Review`) |
+| Dashboard blueprint (Day 22) | D14 | ✅ Complete / Internally Approved & Closed (2026-11-30; 9/9 audit pass) |
+| Developer handoff (Day 23) | D15 (+ SP1) | ✅ Complete / Internally Approved & Closed (2026-12-01 manifest) |
 | Governance & readiness (Day 24) | D16–D18 (+ SQ1, SR1, ST1) | ✅ Complete (D16 Complete / Closed; D17–D18 Complete) |
 | Final consolidation (Day 25) | D01, D19–D21 (+ SS1, SU1) | ✅ Complete (D01, D19–D21 Complete) |
 
 **Deliverable completion vs. review, company approval & operational status:**
 - **Deliverable Completion:** **Complete** across all **21 deliverables (`D01`–`D21`)** in their canonical folders (`submission/01_executive_summary/` through `submission/21_final_report/`).
-- **Internal Review vs. Historical Headers:** `D10`–`D15` carry internal review/approval records in their bundles/manifests and `D16` is `Complete / Closed`; individual Markdown headers in `D05`–`D07`, `D14`, and `D15` retain their historical authoring `Draft / In Review` labels.
+- **Internal Review & Closure:** `D10`–`D15` carry internal review/approval records in their bundles/manifests and `D16` is `Complete / Closed` (historical authoring version logs remain preserved in deliverable changelogs).
 - **Company / Stakeholder Approval:** **Not Confirmed / Pending** — no VELOOP company sign-off or production validation exists. External internship evaluation is separate from deliverable completion.
 - **Individual Item Statuses (Preserved):** `D17` governance controls and `SS1` template remain `Proposed` / `To Be Verified`; `D19` retains all `59` assumptions/open questions as `To Be Verified` / `Blocked`; `D20` retains `BL-001`–`BL-020` as `Proposed`, `Blocked`, `To Be Verified`, or `Not Yet Implemented`.
 - **D18 Verified Readiness Scores (`ST1`):**

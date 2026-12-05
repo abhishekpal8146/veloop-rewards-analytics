@@ -7,7 +7,7 @@
 | Artifact | SF1 — Withdrawal Lifecycle |
 | Enabling deliverables | D06 (Wallet & Withdrawal Analytics Specification), D08 (Event Tracking Plan) — per `docs\requirements_and_deliverable_register.md` (Supporting artifacts: "SF1 \| Withdrawal Lifecycle \| 06, 08") |
 | Required output of | D06 — `registers\progress_tracker.csv` Days 9–10 ("required_outputs: 06; SF1") |
-| Status | DRAFT v0.2 — remediated draft, in review |
+| Status | **Complete** *(v1.0; historical authoring status: DRAFT v0.2 — remediated draft, in review; lifecycle states remain `Proposed` / `To Be Verified`)* |
 | Date | 2026-11-13 |
 
 ### 1.1 Evidence labels
