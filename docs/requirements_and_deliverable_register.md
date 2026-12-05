@@ -3,9 +3,10 @@
 ## Document control
 
 - Project: VELOOP Rewards — Data Analyst Internship, Task 01
-- Register version: Stage 1 draft
+- Register version: Final Consolidated Register (2026-12-05)
 - Created: 2026-11-10
-- Status: Approved structure; content development not started
+- Last Updated: 2026-12-05
+- Status: Finalized — Deliverables D01–D21 completed and published in canonical folders (D02–D16 approved/closed where recorded; D01 and D17–D21 pending evaluation and/or stakeholder verification)
 - Source: Assignment brief supplied by the user on 2026-11-10
 
 ## Evidence policy
@@ -120,12 +121,11 @@ Product features, events, fields, entities, KPIs, controls, dashboards, pipeline
 7. Keep generated simulated data explicitly labelled and method-documented.
 8. Keep supplied raw data unchanged.
 
-## Current project status (as of Review Day, 2026-11-16)
+## Current project status (as of Final Consolidation, 2026-12-05)
 
-- Stage 1 infrastructure and governance registers: Complete.
-- Deliverable 02 (Product Data Audit): Complete (2026-11-10).
-- Deliverable 03 (Data Coverage Matrix & Analytics Gaps): Complete (2026-11-10) — 12 gaps registered in `analytics_gaps.csv`.
-- Deliverable 04 (User Analytics Specification) + SD1: Complete (2026-11-13).
-- Deliverable 05 (Earning & Reward Analytics Specification) + SE1 + SE2: Complete (2026-11-16) — verified against C1–C4 requirements.
-- Deliverable 06 (Wallet & Withdrawal Analytics Specification) + SF1: Complete (2026-11-16) — remediated with OQ-10 and D1 Master Model.
-- Deliverables 01, 07–21: Scheduled in accordance with work plan.
+- **Deliverables D01–D21:** Completed and published in their canonical folders (`submission/01_executive_summary/` through `submission/21_final_report/`).
+- **Approval & Verification Distinctions:**
+  - `D02`–`D09`: Complete (approved/verified at domain review).
+  - `D10`–`D16`: Complete / Formally Approved / Closed as recorded in deliverable manifests and `registers/progress_tracker.csv`.
+  - `D01` and `D17`–`D21`: Completed and audited, pending internship evaluation and/or stakeholder verification.
+- **Production Boundary:** Documentation and specification completion (`D18` Design Readiness `4.31 / 5.0`) does **NOT** mean production implementation, deployment, or validation (`D18` Production Implementation Readiness `0.44 / 5.0`). `59` assumption and open-question items in `D19` remain `To Be Verified` / `Blocked`, and `D20` (`BL-001`–`BL-020`) remains `Proposed` / `Blocked` / `To Be Verified` / `Not Yet Implemented`.

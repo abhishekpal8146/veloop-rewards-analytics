@@ -6,7 +6,7 @@ not host or deploy a running application.
 
 - **Repository:** [`abhishekpal8146/veloop-rewards-analytics`](https://github.com/abhishekpal8146/veloop-rewards-analytics)
 - **Analyst:** Abhishek Pal
-- **Working schedule:** 25 development days (brief header states 22–24 days; the inconsistency is retained for transparency)
+- **Working schedule:** The brief header references 22–24 days, while the detailed schedule extends through Day 25 (this discrepancy is retained transparently).
 
 ---
 
@@ -90,11 +90,11 @@ transaction records. Accordingly, **no withdrawal KPI defined in D06 is currentl
 | D14 | Dashboard Blueprint Specification & Wireframes | [`submission/14_dashboard_blueprint/D14_Dashboard_Blueprint_Specification.md`](submission/14_dashboard_blueprint/D14_Dashboard_Blueprint_Specification.md) · [`D14_Dashboard_Inventory_and_Widget_Matrix.csv`](submission/14_dashboard_blueprint/D14_Dashboard_Inventory_and_Widget_Matrix.csv) · [`D14_Source_Integrity_Manifest.txt`](submission/14_dashboard_blueprint/D14_Source_Integrity_Manifest.txt) |
 | D15 | Developer Analytics Handoff (+ SP1 Critical Payloads) | [`D15_Developer_Analytics_Handoff.md`](submission/15_developer_handoff/D15_Developer_Analytics_Handoff.md) · [`sp1_critical_event_payloads.md`](submission/15_developer_handoff/sp1_critical_event_payloads.md) · [`D15_Source_Integrity_Manifest.txt`](submission/15_developer_handoff/D15_Source_Integrity_Manifest.txt) |
 | D16 | Data Pipeline Proposal (+ SQ1 Component Register & Architecture) | [`D16_Data_Pipeline_Proposal.md`](submission/16_data_pipeline_proposal/D16_Data_Pipeline_Proposal.md) · [`sq1_pipeline_component_register.csv`](submission/16_data_pipeline_proposal/sq1_pipeline_component_register.csv) · [`d16_pipeline_architecture.png`](submission/16_data_pipeline_proposal/d16_pipeline_architecture.png) · [`d16_pipeline_architecture.mmd`](submission/16_data_pipeline_proposal/d16_pipeline_architecture.mmd) · [`D16_Source_Integrity_Manifest.txt`](submission/16_data_pipeline_proposal/D16_Source_Integrity_Manifest.txt) |
-| D17 | Privacy & Governance Proposal (+ SR1 RBAC & SS1 Change Log) | [`D17_Privacy_Governance_Proposal.md`](submission/17_privacy_governance/D17_Privacy_Governance_Proposal.md) |
+| D17 | Privacy & Governance Proposal (`SR1` Access Matrix integrated in §5; `SS1` Metric/Event Change Log referenced in §12) | [`D17_Privacy_Governance_Proposal.md`](submission/17_privacy_governance/D17_Privacy_Governance_Proposal.md) |
 | D18 | Analytics Readiness Assessment (+ ST1 Evidence-Based Scorecard) | [`D18_Analytics_Readiness_Assessment.md`](submission/18_analytics_readiness/D18_Analytics_Readiness_Assessment.md) · [`st1_evidence_based_scorecard.csv`](submission/18_analytics_readiness/st1_evidence_based_scorecard.csv) · [`D18_Source_Integrity_Manifest.txt`](submission/18_analytics_readiness/D18_Source_Integrity_Manifest.txt) |
 | D19 | Assumption & Verification Register (59 preserved records) | [`D19_Assumption_and_Verification_Register.csv`](submission/19_assumption_register/D19_Assumption_and_Verification_Register.csv) · [`D19_Assumption_Verification_Summary.md`](submission/19_assumption_register/D19_Assumption_Verification_Summary.md) · [`D19_Source_Integrity_Manifest.txt`](submission/19_assumption_register/D19_Source_Integrity_Manifest.txt) |
 | D20 | Implementation Backlog (+ SU1 Backlog Dependencies) | [`D20_Implementation_Backlog.md`](submission/20_implementation_backlog/D20_Implementation_Backlog.md) · [`D20_Prioritized_Backlog.csv`](submission/20_implementation_backlog/D20_Prioritized_Backlog.csv) · [`D20_Source_Integrity_Manifest.txt`](submission/20_implementation_backlog/D20_Source_Integrity_Manifest.txt) |
-| D21 | Final Consolidated Report (10-page comprehensive synthesis) | [`D21_Final_Consolidated_Report.md`](submission/21_final_report/D21_Final_Consolidated_Report.md) · [`D21_Final_Consolidated_Report.pdf`](submission/21_final_report/D21_Final_Consolidated_Report.pdf) · [`D21_Source_Integrity_Manifest.txt`](submission/21_final_report/D21_Source_Integrity_Manifest.txt) |
+| D21 | Final Consolidated Report (comprehensive synthesis) | [`D21_Final_Consolidated_Report.md`](submission/21_final_report/D21_Final_Consolidated_Report.md) · [`D21_Final_Consolidated_Report.pdf`](submission/21_final_report/D21_Final_Consolidated_Report.pdf) · [`D21_Source_Integrity_Manifest.txt`](submission/21_final_report/D21_Source_Integrity_Manifest.txt) |
 
 Supporting project documents:
 
